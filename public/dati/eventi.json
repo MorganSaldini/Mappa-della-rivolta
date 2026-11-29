@@ -2,81 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-11-28-roma-corteo-01",
-      "tipo": "corteo",
-      "titolo": "Stati generali dell'autodeterminazione",
-      "data": "2026-11-28",
-      "ora_inizio": null,
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "",
-      "lat": 41.88951,
-      "lng": 12.49087,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Non una di meno"
-      ],
-      "fonte": "https://nonunadimeno.wordpress.com/2026/10/24/20-25-28-nov-2026-in-tutta-italia-la-settimana-degli-stati-generali-dellautodeterminazione/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-10T19:10:46",
-      "gruppo": "g-dfbff6e9740c",
-      "sottotipo": null,
-      "ci_saro": 3
-    },
-    {
-      "id": "2026-11-28-roma-corteo-02",
-      "tipo": "corteo",
-      "titolo": "Corteo nazionale transfemminista",
-      "data": "2026-11-28",
-      "ora_inizio": null,
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "",
-      "lat": 41.9028,
-      "lng": 12.4964,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "Non Una Di Meno"
-      ],
-      "fonte": "https://www.casamadiba.net/post/28novembre2026-tutte-a-roma-corteo-nazionale-transfemminista-di-non-una-di-meno/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-22T00:58:06",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
-      "id": "2026-11-28-roma-assemblea-01",
-      "tipo": "assemblea",
-      "titolo": "Dopo il 20 novembre come continuare la lotta? La proposta del Partito Comunista Rivoluzionario",
-      "data": "2026-11-28",
-      "ora_inizio": "11:00",
-      "ora_fine": "13:00",
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "Via degli irpini 28",
-      "lat": 41.90098,
-      "lng": 12.51401,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Partito Comunista Rivoluzionario Roma"
-      ],
-      "fonte": "https://www.instagram.com/p/DgKuurxurZh/?gwpx=d3lzajlxeWVpZTRz",
-      "stato": "da_verificare",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-27T16:07:27",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
       "id": "2026-11-29-torre-del-greco-assemblea-01",
       "tipo": "assemblea",
       "titolo": "Assemblea dei lavoratori contro carovita e guerra",
@@ -1202,8 +1127,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-11-27T16:07:27",
+  "ultimo_aggiornamento": "2026-11-27T15:00:39",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-11-28T21:39:46Z"
+  "copia_del": "2026-11-29T02:57:31Z"
 }
