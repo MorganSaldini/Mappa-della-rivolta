@@ -2,31 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-02-lecce-assemblea-01",
-      "tipo": "assemblea",
-      "titolo": "L'attualità del Manifesto del Partito Comunista",
-      "data": "2026-12-02",
-      "ora_inizio": "19:30",
-      "ora_fine": "21:45",
-      "comune": "Lecce",
-      "provincia": "LE",
-      "regione": "Puglia",
-      "luogo": "Circolo Arci Zei, via dei Chiaramonte, 2",
-      "lat": 40.35394,
-      "lng": 18.17083,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Partito Comunista Rivoluzionario"
-      ],
-      "fonte": "https://www.instagram.com/p/DgAAldqN2ut/",
-      "stato": "da_verificare",
-      "conferme": 2,
-      "aggiornato_il": "2026-12-01T09:13:23",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": 2
-    },
-    {
       "id": "2026-12-03-roma-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero nazionale ferroviario (sciopero generale del 4 dicembre)",
@@ -1002,7 +977,7 @@
       "aggiornato_il": "2026-12-01T00:08:01",
       "gruppo": null,
       "sottotipo": null,
-      "ci_saro": null
+      "ci_saro": 0
     },
     {
       "id": "2027-01-15-padova-sciopero_categoria-01",
@@ -1055,8 +1030,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-01T09:13:23",
+  "ultimo_aggiornamento": "2026-12-01T00:08:03",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-02T16:42:33Z"
+  "copia_del": "2026-12-03T18:43:45Z"
 }
