@@ -2,58 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-03-roma-sciopero_categoria-01",
-      "tipo": "sciopero_categoria",
-      "titolo": "Sciopero nazionale ferroviario (sciopero generale del 4 dicembre)",
-      "data": "2026-12-03",
-      "ora_inizio": "21:00",
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "Roma centro",
-      "lat": 41.8931,
-      "lng": 12.4828,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "CUB",
-        "SGB",
-        "SI Cobas"
-      ],
-      "fonte": "https://www.qualitytravel.it/scioperi-dicembre-2026-calendario-completo-tutte-le-date-di-treni-aerei-autostrade-e-mezzi-pubblici/194572",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-12-01T00:07:16",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
-      "id": "2026-12-03-milano-altro-01",
-      "tipo": "altro",
-      "titolo": "Critical Mass Milano",
-      "data": "2026-12-03",
-      "ora_inizio": "22:05",
-      "ora_fine": "00:00",
-      "comune": "Milano",
-      "provincia": "MI",
-      "regione": "Lombardia",
-      "luogo": "Piazza mercanti",
-      "lat": 45.46463,
-      "lng": 9.18769,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Autonomi"
-      ],
-      "fonte": "https://www.facebook.com/share/g/1GmPLvQ1jo/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-02T17:20:43",
-      "gruppo": "g-eaf2ac60a0ee",
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
       "id": "2026-12-04-roma-sciopero_generale-01",
       "tipo": "sciopero_generale",
       "titolo": "Sciopero generale nazionale delle categorie pubbliche e private",
@@ -80,7 +28,7 @@
       "aggiornato_il": "2026-10-17T01:27:55",
       "gruppo": null,
       "sottotipo": null,
-      "ci_saro": 0
+      "ci_saro": 1
     },
     {
       "id": "2026-12-04-genova-sciopero_categoria-01",
@@ -183,7 +131,7 @@
       "aggiornato_il": "2026-11-15T14:18:03",
       "gruppo": null,
       "sottotipo": null,
-      "ci_saro": null
+      "ci_saro": 2
     },
     {
       "id": "2026-12-05-roma-corteo-01",
@@ -242,6 +190,54 @@
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": 4
+    },
+    {
+      "id": "2026-12-06-catania-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Nei porti del mediterraneo i criminali di guerra non sono benvenuti",
+      "data": "2026-12-06",
+      "ora_inizio": "09:00",
+      "ora_fine": null,
+      "comune": "Catania",
+      "provincia": "CT",
+      "regione": "Sicilia",
+      "luogo": "Porto di catania",
+      "lat": 37.50106,
+      "lng": 15.09325,
+      "posizione_approssimativa": 0,
+      "organizzatori": [
+        "Catanesi solidali con il popolo palestinese"
+      ],
+      "fonte": "https://www.facebook.com/share/p/1Ht9WQcSu1/?mibextid=wwXIfr",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-03T21:29:25",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2026-12-06-catania-presidio-02",
+      "tipo": "presidio",
+      "titolo": "Nei porti del mediterraneo i criminali di guerra non sono i benvenuti",
+      "data": "2026-12-06",
+      "ora_inizio": "12:00",
+      "ora_fine": null,
+      "comune": "Catania",
+      "provincia": "CT",
+      "regione": "Sicilia",
+      "luogo": "Piazza Stesicoro",
+      "lat": 37.50743,
+      "lng": 15.0859,
+      "posizione_approssimativa": 0,
+      "organizzatori": [],
+      "fonte": "https://www.facebook.com/share/p/1Ht9WQcSu1/?mibextid=wwXIfr",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-03T21:32:26",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
     },
     {
       "id": "2026-12-07-roma-sciopero_categoria-01",
@@ -1030,8 +1026,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-01T00:08:03",
+  "ultimo_aggiornamento": "2026-12-03T21:32:26",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-03T18:43:45Z"
+  "copia_del": "2026-12-04T09:54:06Z"
 }
