@@ -2,64 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-05-roma-corteo-01",
-      "tipo": "corteo",
-      "titolo": "La Terra Chiamò",
-      "data": "2026-12-05",
-      "ora_inizio": "12:30",
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "Piazza del Popolo",
-      "lat": 41.91073,
-      "lng": 12.47637,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "ASviS",
-        "Fondazione Symbola",
-        "Future Food Institute",
-        "Greenpeace Italia",
-        "Kyoto Club"
-      ],
-      "fonte": "https://laterrachiamo.org/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-03T16:36:20",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": 0
-    },
-    {
-      "id": "2026-12-05-roma-corteo-02",
-      "tipo": "corteo",
-      "titolo": "Manifestazione nazionale della sanità pubblica",
-      "data": "2026-12-05",
-      "ora_inizio": "15:00",
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "Piazza Vittorio Emanuele II (arrivo in via dei Fori Imperiali)",
-      "lat": 41.8945,
-      "lng": 12.5054,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Anaao Assomed",
-        "Cimo-Fesmed",
-        "Aaroi-Emac",
-        "FP CGIL",
-        "CISL Medici"
-      ],
-      "fonte": "https://www.ilpoliticoweb.it/sanita-piazza-5-dicembre-manovra/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-11T17:51:02",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": 4
-    },
-    {
       "id": "2026-12-06-catania-presidio-01",
       "tipo": "presidio",
       "titolo": "Nei porti del mediterraneo i criminali di guerra non sono benvenuti",
@@ -228,7 +170,7 @@
       "aggiornato_il": "2026-11-03T16:36:55",
       "gruppo": null,
       "sottotipo": null,
-      "ci_saro": 6
+      "ci_saro": 7
     },
     {
       "id": "2026-12-14-fiumicino-sciopero_categoria-01",
@@ -874,5 +816,5 @@
   "ultimo_aggiornamento": "2026-12-05T16:11:00",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-05T18:53:44Z"
+  "copia_del": "2026-12-06T00:53:16Z"
 }
