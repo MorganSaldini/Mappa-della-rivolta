@@ -2,31 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-06-catania-presidio-01",
-      "tipo": "presidio",
-      "titolo": "Nei porti del mediterraneo i criminali di guerra non sono benvenuti",
-      "data": "2026-12-06",
-      "ora_inizio": "09:00",
-      "ora_fine": null,
-      "comune": "Catania",
-      "provincia": "CT",
-      "regione": "Sicilia",
-      "luogo": "Porto di catania",
-      "lat": 37.50106,
-      "lng": 15.09325,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Catanesi solidali con il popolo palestinese"
-      ],
-      "fonte": "https://www.facebook.com/share/p/1Ht9WQcSu1/?mibextid=wwXIfr",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-12-05T16:11:00",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
       "id": "2026-12-07-roma-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero nazionale di 24 ore dell'autotrasporto merci",
@@ -813,8 +788,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-05T16:11:00",
+  "ultimo_aggiornamento": "2026-12-01T00:08:03",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-06T00:53:16Z"
+  "copia_del": "2026-12-07T00:04:37Z"
 }
