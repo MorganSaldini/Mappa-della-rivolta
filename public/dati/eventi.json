@@ -2,31 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-07-roma-sciopero_categoria-01",
-      "tipo": "sciopero_categoria",
-      "titolo": "Sciopero nazionale di 24 ore dell'autotrasporto merci",
-      "data": "2026-12-07",
-      "ora_inizio": null,
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "",
-      "lat": 41.9028,
-      "lng": 12.4964,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "USB Lavoro Privato"
-      ],
-      "fonte": "https://www.trasportoeuropa.it/notizie/autotrasporto/usb-proclama-scioperi-dei-camionisti-a-dicembre-2026/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-11-22T00:58:34",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
       "id": "2026-12-09-torino-assemblea-01",
       "tipo": "assemblea",
       "titolo": "Incontro sulla \"Clown Army\", azione nonviolenta di piazza",
@@ -791,5 +766,5 @@
   "ultimo_aggiornamento": "2026-12-01T00:08:03",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-07T00:04:37Z"
+  "copia_del": "2026-12-08T07:33:04Z"
 }
