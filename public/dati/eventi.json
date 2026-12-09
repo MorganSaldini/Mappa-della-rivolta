@@ -52,6 +52,31 @@
       "ci_saro": 1
     },
     {
+      "id": "2026-12-11-bologna-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Presidio contro la partita Virtus Bologna macabi",
+      "data": "2026-12-11",
+      "ora_inizio": "18:30",
+      "ora_fine": "23:59",
+      "comune": "Bologna",
+      "provincia": "BO",
+      "regione": "Emilia-Romagna",
+      "luogo": "Giardino parker lennon",
+      "lat": 44.5038,
+      "lng": 11.35717,
+      "posizione_approssimativa": 0,
+      "organizzatori": [
+        "Giovani Palestinesi Bologna"
+      ],
+      "fonte": "https://www.instagram.com/p/DgfCe0URR0d/?bqrl=NnVqNmFpd3J5Mg==",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-08T23:01:23",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-11-genova-altro-01",
       "tipo": "altro",
       "titolo": "L'Europa brucia?",
@@ -763,8 +788,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-01T00:08:03",
+  "ultimo_aggiornamento": "2026-12-08T23:01:23",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-08T07:33:04Z"
+  "copia_del": "2026-12-09T04:40:50Z"
 }
