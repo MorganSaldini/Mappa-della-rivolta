@@ -1,216 +1,101 @@
 [
   {
-    "tipo": "corteo",
-    "titolo": "Corteo nazionale transfemminista",
-    "data": "2026-11-28",
-    "ora_inizio": null,
+    "tipo": "presidio",
+    "titolo": "Presidio per la Palestina davanti alla Prefettura",
+    "data": "2026-12-10",
+    "ora_inizio": "17:00",
     "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "lat": 41.9028,
-    "lng": 12.4964,
-    "posizione_approssimativa": true,
-    "luogo": "",
-    "organizzatori": [
-      "Non Una Di Meno"
-    ],
-    "fonte": "https://www.casamadiba.net/post/28novembre2026-tutte-a-roma-corteo-nazionale-transfemminista-di-non-una-di-meno/",
-    "note": "Corteo nazionale a Roma; luogo e ora di partenza non indicati dalle fonti. Confermato anche da cittadellaspezia.com (13/11)"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero dei trasporti merci Vincenzo Miele Trasporti",
-    "data": "2026-11-30",
-    "ora_inizio": "07:00",
-    "ora_fine": "11:00",
-    "comune": "Volla",
-    "provincia": "NA",
-    "regione": "Campania",
-    "luogo": "Volla centro",
-    "lat": 40.88,
-    "lng": 14.341,
+    "comune": "Cuneo",
+    "provincia": "CN",
+    "regione": "Piemonte",
+    "luogo": "Prefettura, via Roma 3",
+    "lat": 44.393,
+    "lng": 7.549,
     "posizione_approssimativa": true,
     "organizzatori": [
-      "CSE-FNILT",
-      "UGL Viabilità e Logistica"
+      "Rete cuneese per la Palestina",
+      "Donne in cammino per la pace"
     ],
-    "fonte": "https://scioperiitalia.it/prossimi-scioperi",
-    "note": "4 ore, trasporto merci, azienda di Volla"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero nazionale ferroviario (sciopero generale del 4 dicembre)",
-    "data": "2026-12-03",
-    "ora_inizio": "21:00",
-    "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Roma centro",
-    "lat": 41.8931,
-    "lng": 12.4828,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "CUB",
-      "SGB",
-      "SI Cobas"
-    ],
-    "fonte": "https://www.qualitytravel.it/scioperi-dicembre-2026-calendario-completo-tutte-le-date-di-treni-aerei-autostrade-e-mezzi-pubblici/194572",
-    "note": "Treni dalle 21:00 del 3 alle 21:00 del 4/12; autostrade dalle 22:00 del 3 alle 22:00 del 4. Nazionale, nessun luogo indicato"
-  },
-  {
-    "ora_inizio": null,
-    "ora_fine": null,
-    "luogo": null,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Fp CGIL",
-      "Uil Fp"
-    ],
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero regionale di 24 ore della sanità ligure",
-    "data": "2026-12-04",
-    "comune": "Genova",
-    "provincia": "GE",
-    "regione": "Liguria",
-    "lat": 44.4072,
-    "lng": 8.934,
-    "fonte": "https://www.lanazione.it/la-spezia/cronaca/lautunno-caldo-della-sanita-cgil-5269441e",
-    "note": "Sciopero regionale sanità Liguria, 24 ore; nessun presidio indicato dalla fonte"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero dei lavoratori del gruppo Iren",
-    "data": "2026-12-04",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Reggio nell'Emilia",
-    "provincia": "RE",
-    "regione": "Emilia-Romagna",
-    "luogo": "",
-    "lat": 44.6983,
-    "lng": 10.6312,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "FILCTEM-CGIL",
-      "FEMCA-CISL",
-      "FLAEI-CISL",
-      "UILTEC",
-      "FP-CGIL",
-      "FIT-CISL",
-      "UILTRASPORTI"
-    ],
-    "fonte": "https://www.cisl.it/sciopero-gruppo-iren-4-dicembre/",
-    "note": "Settore energia/multiservizi; orari e piazze non indicati. Posizione alla sede del gruppo. Verificare rapporto con la proposta Iren del 23/11"
+    "fonte": "https://www.targatocn.it/2026/12/08/leggi-notizia/argomenti/attualita/articolo/cuneo-il-10-dicembre-manifestazione-per-la-palestina-davanti-alla-prefettura.html",
+    "note": "Giornata dei diritti umani; presidio poi breve corteo fino alla Torre Civica."
   },
   {
     "tipo": "presidio",
-    "titolo": "Presidio davanti al Ministero dei Trasporti per lo sciopero dei trasporti",
-    "data": "2026-12-04",
-    "ora_inizio": "11:00",
+    "titolo": "Presidio dei lavoratori INAF davanti alla sede centrale",
+    "data": "2026-12-10",
+    "ora_inizio": "10:00",
     "ora_fine": null,
     "comune": "Roma",
     "provincia": "RM",
     "regione": "Lazio",
-    "luogo": "Piazzale di Porta Pia",
-    "lat": 41.9093,
-    "lng": 12.5014,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "USB Lavoro Privato"
-    ],
-    "fonte": "https://pubblicoimpiego.usb.it/leggi-notizia/usb-trasporti-rilancia-la-battaglia-decisiva-contro-la-legge-anti-sciopero-il-comparto-torna-a-scioperare-il-4-dicembre-ore-1100-presidio-davanti-al-ministero-dei-trasporti-1620-1.html",
-    "note": "Comparto trasporti USB in sciopero il 4/12; presidio contro la legge sugli scioperi"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero nazionale dei Vigili del Fuoco",
-    "data": "2026-12-04",
-    "ora_inizio": "09:00",
-    "organizzatori": [],
-    "fonte": "https://orizzonteinsegnanti.it/scioperi-nel-settore-scuola-e-pubblico-impiego-il-calendario-delle-mobilitazioni-per-novembre-e-dicembre-2026/",
-    "note": "Sciopero nazionale di 4 ore (09-13) per il personale turnista; sigla promotrice non indicata dalla fonte. Nessun luogo: posizione indicativa a Roma.",
-    "ora_fine": "13:00",
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Roma centro",
-    "lat": 41.8931,
-    "lng": 12.4828,
-    "posizione_approssimativa": true
-  },
-  {
-    "tipo": "sciopero_generale",
-    "titolo": "Sciopero generale nazionale delle categorie pubbliche e private",
-    "data": "2026-12-04",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "",
-    "lat": 41.9028,
-    "lng": 12.4964,
+    "luogo": "Sede centrale INAF, Monte Mario",
+    "lat": 41.923,
+    "lng": 12.452,
     "posizione_approssimativa": true,
     "organizzatori": [
-      "CUB",
-      "ADL Varese",
-      "SGB",
-      "CIB-UNICOBAS",
-      "SBM",
-      "SGC",
-      "SI-COBAS",
-      "USI 1912"
+      "Flc Cgil"
     ],
-    "fonte": "https://mit.gov.it/node/124",
-    "note": "Intera giornata; treni 21 del 3-21 del 4; autostrade 22 del 3-22 del 4. Anche USI 1912: precari e atipici, escluso trasporti | Unito: USI 1912 sciopero generale precari e atipici, trasporti esclusi (q"
+    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
+    "note": "Presidio del personale dell'Istituto Nazionale di Astrofisica, sede di Monte Mario."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio per la vertenza Fonderie Pisano davanti al Comune",
+    "data": "2026-12-10",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Salerno",
+    "provincia": "SA",
+    "regione": "Campania",
+    "luogo": "Comune di Salerno",
+    "lat": 40.677,
+    "lng": 14.756,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Fiom Cgil"
+    ],
+    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
+    "note": "Presidio dei lavoratori Fonderie Pisano davanti al Comune di Salerno; orario non indicato."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio del lavoro agricolo davanti alla Prefettura",
+    "data": "2026-12-11",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "L'Aquila",
+    "provincia": "AQ",
+    "regione": "Abruzzo",
+    "luogo": "Prefettura",
+    "lat": 42.3506,
+    "lng": 13.3995,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Flai Cgil",
+      "Fai Cisl",
+      "Uila Uil"
+    ],
+    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
+    "note": "Presidio dei lavoratori agricoli; orario e indirizzo non indicati."
   },
   {
     "tipo": "corteo",
-    "titolo": "Manifestazione nazionale della sanità pubblica",
-    "data": "2026-12-05",
-    "ora_inizio": "15:00",
-    "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Piazza Vittorio Emanuele II (arrivo in via dei Fori Imperiali)",
-    "lat": 41.8945,
-    "lng": 12.5054,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "Anaao Assomed",
-      "Cimo-Fesmed",
-      "Aaroi-Emac",
-      "FP CGIL",
-      "CISL Medici",
-      "Nursind",
-      "Nursing Up",
-      "UDU",
-      "Rete della Conoscenza - Link"
-    ],
-    "fonte": "https://lespresso.it/c/politica/2026/11/10/manovra-sanita-medici-infermieri-sciopero-proteste-quando-5-dicembre-20-novembre/65808",
-    "note": "Sciopero sanità con corteo nazionale contro la Manovra (26 sigle). Adesione UIL discordante tra fonti; vedi anche quifinanza.it sciopero-sanita-5-dicembre-2026"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero nazionale di 24 ore dell'autotrasporto merci",
-    "data": "2026-12-07",
+    "titolo": "Manifestazione nazionale CGIL \"Una e indivisibile. L'Italia riparte dal Mezzogiorno\"",
+    "data": "2026-12-12",
     "ora_inizio": null,
     "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "lat": 41.9028,
-    "lng": 12.4964,
+    "comune": "Cosenza",
+    "provincia": "CS",
+    "regione": "Calabria",
+    "luogo": null,
+    "lat": 39.2988,
+    "lng": 16.254,
     "posizione_approssimativa": true,
-    "luogo": "",
     "organizzatori": [
-      "USB Lavoro Privato"
+      "Cgil"
     ],
-    "fonte": "https://www.trasportoeuropa.it/notizie/autotrasporto/usb-proclama-scioperi-dei-camionisti-a-dicembre-2026/",
-    "note": "Autisti merci generali, 24 ore. Dal 2/12 blocco straordinari e sciopero fascia 22-06. Nazionale: posizione a Roma centro"
+    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
+    "note": "Corteo nazionale con comizio conclusivo; orario e percorso non indicati dalla fonte."
   },
   {
     "tipo": "corteo",
@@ -230,6 +115,40 @@
     ],
     "fonte": "https://www.ilfattoquotidiano.it/2026/11/01/usb-manifestazione-12-dicembre-roma-notizie/8557106/",
     "note": "Annunciata all'assemblea nazionale USB del 1/11; luogo e orario non ancora comunicati: Roma centro"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero dell'igiene ambientale ad Andria",
+    "data": "2026-12-14",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Andria",
+    "provincia": "BT",
+    "regione": "Puglia",
+    "luogo": null,
+    "lat": 41.227,
+    "lng": 16.2955,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero nei servizi rifiuti (Gial Plast, Impregico, Si Eco); orari non indicati."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del trasporto merci in Sardegna",
+    "data": "2026-12-14",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Cagliari",
+    "provincia": "CA",
+    "regione": "Sardegna",
+    "luogo": null,
+    "lat": 39.2238,
+    "lng": 9.1217,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://scioperiitalia.it/notizie",
+    "note": "Sciopero regionale trasporto merci 14-15 dicembre; sigle e orari non comunicati. Posizione: capoluogo."
   },
   {
     "tipo": "sciopero_categoria",
@@ -255,6 +174,23 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero della cooperativa sociale Proges a Firenze",
+    "data": "2026-12-14",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": null,
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero locale settore socio-sanitario; orari non indicati."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero Aviation Services negli aeroporti di Fiumicino e Ciampino",
     "data": "2026-12-14",
     "ora_inizio": "00:00",
@@ -270,7 +206,24 @@
       "FAST-CONFSAL"
     ],
     "fonte": "https://mit.gov.it/node/124",
-    "note": "24 ore, trasporto aereo; anche aeroporto di Ciampino | Unito: ADR Security Fiumicino e Ciampino 10-18 (money.it 25/11)"
+    "note": "24 ore, trasporto aereo; anche aeroporto di Ciampino | Unito: ADR Security Fiumicino e Ciampino 10-18 (money.it 25/11) Anche ADR Security a Fiumicino."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero vigilanza Scurpol all'aeroporto di Pisa",
+    "data": "2026-12-14",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Pisa",
+    "provincia": "PI",
+    "regione": "Toscana",
+    "luogo": "Aeroporto Galileo Galilei",
+    "lat": 43.6839,
+    "lng": 10.3927,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero locale nel settore aeroportuale; orari non indicati."
   },
   {
     "tipo": "sciopero_categoria",
@@ -291,6 +244,23 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero Italgas Reti a Torino",
+    "data": "2026-12-14",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Torino",
+    "provincia": "TO",
+    "regione": "Piemonte",
+    "luogo": null,
+    "lat": 45.0703,
+    "lng": 7.6869,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero locale settore energia/gas; orari non indicati."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero ENAV all'aeroporto di Bologna",
     "data": "2026-12-15",
     "ora_inizio": "00:00",
@@ -306,7 +276,7 @@
       "UILT-UIL"
     ],
     "fonte": "https://mit.gov.it/node/124",
-    "note": "24 ore, trasporto aereo"
+    "note": "24 ore, trasporto aereo Anche personale tecnico-amm. Università di Bologna 8:30-10:30."
   },
   {
     "tipo": "sciopero_categoria",
@@ -326,6 +296,59 @@
     ],
     "fonte": "https://radiogold.it/news-alessandria/cronaca/451919-sciopero-amc-casale-monferrato-15-dicembre-2026-autobus-orari/",
     "note": "4 ore bus urbani: autisti 9-11:30, impianti fissi 8:30-12:30; garantite 6-9 e 11:30-14:30 e trasporto scolastico"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del trasporto merci a Firenze",
+    "data": "2026-12-15",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": null,
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero di 24 ore di aziende di trasporto merci su gomma tra Firenze e Livorno.",
+    "gruppo": "merci-toscana-2026-12-15"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero bus Minerva Bus a Fiumicino",
+    "data": "2026-12-15",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Fiumicino",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": null,
+    "lat": 41.771,
+    "lng": 12.227,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero locale trasporto pubblico; orari non indicati."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del trasporto merci a Livorno",
+    "data": "2026-12-15",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Livorno",
+    "provincia": "LI",
+    "regione": "Toscana",
+    "luogo": null,
+    "lat": 43.5485,
+    "lng": 10.3106,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero di 24 ore di aziende di trasporto merci su gomma tra Firenze e Livorno.",
+    "gruppo": "merci-toscana-2026-12-15"
   },
   {
     "ora_inizio": null,
@@ -364,7 +387,26 @@
     ],
     "fonte": "https://www.ansa.it/sito/notizie/cronaca/2026/10/27/sciopero-nazionale-dei-taxi-il-15-dicembre_0693e19f-1d49-4414-a09e-43c4a39a5777.html",
     "gruppo": "taxi-mobilitazione-2026",
-    "note": "Sciopero taxi di tutta la giornata in tutta Italia, manifestazione unitaria a Roma; luogo e fasce garantite da comunicare"
+    "note": "Sciopero taxi di tutta la giornata in tutta Italia, manifestazione unitaria a Roma; luogo e fasce garantite da comunicare Anche trasporto pubblico locale a Roma (USB, Filt, Fit, Uilt)."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del trasporto pubblico ad Alessandria",
+    "data": "2026-12-16",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Alessandria",
+    "provincia": "AL",
+    "regione": "Piemonte",
+    "luogo": null,
+    "lat": 44.9128,
+    "lng": 8.6152,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filt Cgil"
+    ],
+    "fonte": "https://scioperiitalia.it/notizie",
+    "note": "Sciopero locale trasporto pubblico; orari non indicati dalla fonte."
   },
   {
     "tipo": "sciopero_categoria",
@@ -385,6 +427,25 @@
     ],
     "fonte": "https://scioperiitalia.it/sciopero/2026-12-16-aerei-personale-soc-la-lucente-appalto-pulizie-8616",
     "note": "4 ore, appalto pulizie aeroportuali"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero bus Autolinee Toscane a Firenze",
+    "data": "2026-12-16",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": null,
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Cobas Lavoro Privato"
+    ],
+    "fonte": "https://scioperiitalia.it/notizie",
+    "note": "Sciopero locale trasporto pubblico; orari non indicati dalla fonte."
   },
   {
     "tipo": "sciopero_categoria",
@@ -448,7 +509,7 @@
       "FAISA-CISAL"
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
-    "note": "4 ore, trasporto pubblico locale (metro, funicolari, bus); posizione indicativa | money.it 25/11 dà ANM revocato, scioperiitalia lo elenca 11-15: verificare. Unito: Air Campania 24 ore (money.it)"
+    "note": "4 ore, trasporto pubblico locale (metro, funicolari, bus); posizione indicativa | money.it 25/11 dà ANM revocato, scioperiitalia lo elenca 11-15: verificare. Unito: Air Campania 24 ore (money.it) Anch"
   },
   {
     "tipo": "sciopero_categoria",
@@ -531,6 +592,110 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero Poste Italiane in Emilia-Romagna",
+    "data": "2026-12-21",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Bologna",
+    "provincia": "BO",
+    "regione": "Emilia-Romagna",
+    "luogo": null,
+    "lat": 44.4949,
+    "lng": 11.3426,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
+    "note": "Sciopero regionale limitato a straordinari, trasferte e reperibilità. Posizione: capoluogo."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del commercio in Calabria",
+    "data": "2026-12-25",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Catanzaro",
+    "provincia": "CZ",
+    "regione": "Calabria",
+    "luogo": null,
+    "lat": 38.9098,
+    "lng": 16.5877,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filcams Cgil",
+      "Uiltucs"
+    ],
+    "fonte": "https://www.lametino.it/ultimora/la-festa-non-si-vende-annunciato-sciopero-nel-commercio-in-calabria.html",
+    "note": "Sciopero regionale commercio e grande distribuzione, intero turno. Uiltucs indica anche il 26/12. Posizione: capoluogo.",
+    "gruppo": "commercio-calabria-festivi"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del commercio in Calabria",
+    "data": "2027-01-01",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Catanzaro",
+    "provincia": "CZ",
+    "regione": "Calabria",
+    "luogo": null,
+    "lat": 38.9098,
+    "lng": 16.5877,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filcams Cgil",
+      "Uiltucs"
+    ],
+    "fonte": "https://www.lametino.it/ultimora/la-festa-non-si-vende-annunciato-sciopero-nel-commercio-in-calabria.html",
+    "note": "Sciopero regionale commercio e grande distribuzione, intero turno. Posizione: capoluogo.",
+    "gruppo": "commercio-calabria-festivi"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del commercio in Calabria",
+    "data": "2027-01-06",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Catanzaro",
+    "provincia": "CZ",
+    "regione": "Calabria",
+    "luogo": null,
+    "lat": 38.9098,
+    "lng": 16.5877,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filcams Cgil",
+      "Uiltucs"
+    ],
+    "fonte": "https://www.lametino.it/ultimora/la-festa-non-si-vende-annunciato-sciopero-nel-commercio-in-calabria.html",
+    "note": "Sciopero regionale commercio e grande distribuzione, intero turno. Posizione: capoluogo.",
+    "gruppo": "commercio-calabria-festivi"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero degli straordinari Mobilità di Marca",
+    "data": "2027-01-08",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Treviso",
+    "provincia": "TV",
+    "regione": "Veneto",
+    "luogo": null,
+    "lat": 45.6669,
+    "lng": 12.243,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filt Cgil",
+      "Fit Cisl",
+      "Uiltrasporti",
+      "Faisa Cisal",
+      "Ugl Autoferro",
+      "Usb"
+    ],
+    "fonte": "https://www.tribunatreviso.it/cronaca/treviso-mom-sciopero-straordinari-gennaio-febbraio-sindacati-jnfiysu6",
+    "note": "Sciopero del lavoro straordinario nel trasporto locale dall'8 gennaio al 5 febbraio."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero del personale AMAT di Palermo",
     "data": "2027-01-10",
     "ora_inizio": "09:30",
@@ -547,6 +712,65 @@
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
     "note": "8 ore, trasporto pubblico locale"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale della manutenzione infrastruttura RFI",
+    "data": "2027-01-10",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": null,
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Cobas Lavoro Privato"
+    ],
+    "fonte": "https://treniamo.it/it/scioperi/2027-01-10-nazionale-b5862b",
+    "note": "Sciopero ferroviario nazionale di 24 ore; nessun luogo indicato, posizione a Roma centro."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero Ferrovie del Sud Est a Bari",
+    "data": "2027-01-11",
+    "ora_inizio": "05:00",
+    "ora_fine": "07:59",
+    "comune": "Bari",
+    "provincia": "BA",
+    "regione": "Puglia",
+    "luogo": null,
+    "lat": 41.1171,
+    "lng": 16.8719,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filt Cgil",
+      "Fit Cisl",
+      "Faisa Cisal"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-01",
+    "note": "Sciopero locale trasporto pubblico."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del personale GSA su autostrade e ANAS",
+    "data": "2027-01-11",
+    "ora_inizio": "08:00",
+    "ora_fine": "20:00",
+    "comune": "Bologna",
+    "provincia": "BO",
+    "regione": "Emilia-Romagna",
+    "luogo": null,
+    "lat": 44.4949,
+    "lng": 11.3426,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Sgb"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-01",
+    "note": "Sciopero 11-12 gennaio, 8-20, settore circolazione stradale in più province (Bologna, Forlì-Cesena, Ferrara)."
   },
   {
     "tipo": "sciopero_categoria",
@@ -665,5 +889,26 @@
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
     "note": "24 ore, controllo del traffico aereo"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero Trenitalia in Sicilia",
+    "data": "2027-01-29",
+    "ora_inizio": "09:01",
+    "ora_fine": "17:00",
+    "comune": "Palermo",
+    "provincia": "PA",
+    "regione": "Sicilia",
+    "luogo": null,
+    "lat": 38.1157,
+    "lng": 13.3615,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filt Cgil",
+      "Fit Cisl",
+      "Uiltrasporti"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-01",
+    "note": "Sciopero regionale ferroviario. Posizione: capoluogo."
   }
 ]
