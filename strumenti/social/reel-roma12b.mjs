@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import { execSync } from 'node:child_process'; import { chromium } from 'playwright-core';
 import { cssBase, rendi, CHROME } from './motore.mjs'; import { P, PIANO, ROUTE, GIOV, pianoSVG, nomi } from './percorso-roma.mjs';
 const b64 = (f, t = 'jpeg') => `data:image/${t};base64,` + fs.readFileSync(f).toString('base64');
-const CARTA = b64('foto12/carta.jpg'), AER = b64('foto12/c-aereo.png', 'png'), BOL = b64('foto12/c-bologna.png', 'png'), BRE = b64('foto12/c-brescia.png', 'png');
+const CARTA = b64('foto12/carta.jpg'), AER = b64('foto12/c-aereo.png', 'png'), BOL = b64('foto12/c-folla2.png', 'png'), BRE = b64('foto12/c-brescia.png', 'png');
 const SC = { a: [0, 3.2], b: [3.2, 5.8], c: [5.8, 9.4], d: [9.4, 13.0], e: [13.0, 15.9], f: [15.9, 20.3], g: [20.3, 30.8], h: [30.8, 35.6] }, TOT = 35.6;
 const CAP = [[0.25, 'Non ci hanno ascoltato.', ['ascoltato.']], [3.35, 'Quindi continuiamo.', ['continuiamo.']],
   [6.1, 'I salari valgono', ['salari']], [7.5, 'meno che nel 2008.', ['2008.']], [9.7, 'Spesa militare 2027:', ['militare']], [11.2, 'mai così alta.', ['alta.']],
@@ -29,7 +29,7 @@ body{background:url(${CARTA}) center/cover}.lay{position:absolute;inset:0;displa
 #pl{position:absolute;left:0;top:0;width:${PIANO.w}px;height:${PIANO.h}px;transform-origin:0 0;background:#efe9df;box-shadow:0 0 0 4000px #efe9df}`;
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
 <div class="lay" id="a"><img id="aer" class="stk" src="${AER}" style="position:absolute;left:90px;top:300px;width:900px;transform:rotate(-3deg)"><div class="lab nero" id="la1" style="left:120px;top:250px;transform:rotate(-4deg)">Sabato 12 dicembre</div></div>
-<div class="lay" id="b"><img id="bol" class="stk" src="${BOL}" style="position:absolute;left:250px;top:250px;width:600px;transform:rotate(3deg)"><div class="lab ross" id="lb1" style="left:90px;top:1040px;font-size:70px;transform:rotate(-3deg)">Sabato tocca a Roma</div></div>
+<div class="lay" id="b"><img id="bol" class="stk" src="${BOL}" style="position:absolute;left:80px;top:520px;width:920px;transform:rotate(3deg)"><div class="lab ross" id="lb1" style="left:90px;top:420px;font-size:70px;transform:rotate(-3deg)">Sabato tocca a Roma</div></div>
 <div class="lay" id="c"><div class="stk" id="bst" style="position:absolute;left:325px;top:330px;transform:rotate(-6deg)">${busta}</div><div class="big" id="n1" style="top:770px">−8,7%</div><div class="lab nero" id="lc1" style="left:100px;top:280px;font-size:36px">Fonte: OIL</div></div>
 <div class="lay" id="d"><div class="stk" id="cr" style="position:absolute;left:260px;top:360px">${carro}</div><div class="big" id="n2" style="top:720px;font-size:250px">40 MLD €</div><div class="lab nero" id="ld1" style="left:100px;top:280px;font-size:36px">Fonte: Osservatorio Milex</div></div>
 <div class="lay" id="e"><img id="bre" class="stk" src="${BRE}" style="position:absolute;left:110px;top:300px;width:860px;transform:rotate(2deg)"></div>
@@ -98,8 +98,8 @@ for (const [t, n] of [[2.9, 'cover'], [5.4, 'k1'], [19.6, 'k2'], [22.0, 'k3'], [
 await b.close();
 if (process.argv[2] === 'video') {
   await rendi({ html, durata: TOT, uscita: 'out12/r2-muto.mp4', cartella: 'out12/f-r2' }); const Cv = 0.6;
-  const tb = [0.25, 3.35, 6.3, 9.8, 13.15, 13.85, 14.55, 15.25, 16.0, 16.9, 21.1, 23.1, 30.8].map((x) => (Cv + x).toFixed(2)).join(',');
-  execSync(`python3 suoni.py out12/bling-r2.wav ${(Cv + TOT).toFixed(2)} "${tb}" ${(Cv + SC.h[0] + 0.8).toFixed(2)}`);
-  execSync(`ffmpeg -v error -y -loop 1 -framerate 30 -t ${Cv} -i out12/r2-cover.png -i out12/r2-muto.mp4 -i out12/bling-r2.wav -filter_complex "[0:v]format=yuv420p,setsar=1[c];[1:v]format=yuv420p,setsar=1[r];[c][r]concat=n=2:v=1:a=0[v]" -map "[v]" -map 2:a -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart out12/reel-roma12-v2.mp4`);
+  const C = (v) => (Cv + v).toFixed(2), tagli = [SC.b[0], SC.c[0], SC.d[0], SC.e[0], SC.f[0], SC.h[0]].map(C).join(','), carte = [0.9, 3.9, 7.2, 10.8, 16.0, 16.4, 17.0, 21.1, 23.1].map(C).join(',');
+  execSync(`python3 transizioni.py out12/fx-r2.wav ${C(TOT)} "whoosh:${tagli}" "carta:${carte}" "riser:${C(SC.g[0])}"`);
+  execSync(`ffmpeg -v error -y -loop 1 -framerate 30 -t ${Cv} -i out12/r2-cover.png -i out12/r2-muto.mp4 -i out12/fx-r2.wav -filter_complex "[0:v]format=yuv420p,setsar=1[c];[1:v]format=yuv420p,setsar=1[r];[c][r]concat=n=2:v=1:a=0[v]" -map "[v]" -map 2:a -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart out12/reel-roma12-v3.mp4`);
 }
 console.log('ok');
