@@ -99,7 +99,7 @@
   },
   {
     "tipo": "corteo",
-    "titolo": "Manifestazione nazionale USB contro guerra e carovita, con spezzone giovanile",
+    "titolo": "Manifestazione nazionale USB contro guerra e carovita",
     "data": "2026-12-12",
     "ora_inizio": "14:00",
     "ora_fine": null,
@@ -114,7 +114,26 @@
       "USB"
     ],
     "fonte": "https://www.infoaut.org/bisogni/12-dicembre-di-nuovo-in-piazza",
-    "note": "Concentramento 14:00 in piazza della Repubblica. Spezzone giovanile (studenti universitari e medi) parte alle 12:30 da piazzale Aldo Moro (Sapienza)."
+    "note": "Concentramento alle 14:00 in piazza della Repubblica; delegazioni da tutta Italia.",
+    "gruppo": "usb-roma-2026-12-12"
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Spezzone giovanile dalla Sapienza",
+    "data": "2026-12-12",
+    "ora_inizio": "12:30",
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Piazzale Aldo Moro (Sapienza)",
+    "lat": 41.903,
+    "lng": 12.5145,
+    "posizione_approssimativa": false,
+    "organizzatori": [],
+    "fonte": "https://www.infoaut.org/bisogni/12-dicembre-di-nuovo-in-piazza",
+    "gruppo": "usb-roma-2026-12-12",
+    "note": "Studenti universitari e medi partono alle 12:30 e raggiungono il corteo nazionale USB in piazza della Repubblica."
   },
   {
     "tipo": "sciopero_categoria",
