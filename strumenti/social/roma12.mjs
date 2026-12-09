@@ -10,9 +10,9 @@ const S = [
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,22,.55),rgba(20,18,22,.05) 28%,rgba(20,18,22,.1) 55%,rgba(20,18,22,.95) 82%)"></div>
 <div style="position:absolute;left:80px;right:80px;bottom:80px;color:#fff">
 <p class="k" style="color:#ff8f86">Sabato 12 dicembre · Roma</p>
-<p style="font:800 124px/.84 T;text-transform:uppercase;margin-top:18px">Ci eravamo<br>fermati.</p>
-<p style="font:800 124px/.84 T;text-transform:uppercase;color:#ff5a4e">Il carovita no.</p>
-<p style="font:600 40px/1.3 C;margin-top:28px">Sabato si torna in piazza. Scorri e capisci perché.</p></div>`,
+<p style="font:800 124px/.84 T;text-transform:uppercase;margin-top:18px">Non ci hanno<br>ascoltato.</p>
+<p style="font:800 124px/.84 T;text-transform:uppercase;color:#ff5a4e">Continuiamo.</p>
+<p style="font:600 40px/1.3 C;margin-top:28px">Dall'ultimo sciopero le piazze non si sono mai fermate. Sabato tocca a Roma. Scorri e capisci perché.</p></div>`,
 // 2 salari
 `<div style="position:absolute;inset:0;background:#f6f3ee;padding:190px 80px 0">
 <p class="k" style="color:#c8322a">Il primo motivo</p>
