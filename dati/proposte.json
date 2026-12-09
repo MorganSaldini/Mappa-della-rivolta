@@ -99,22 +99,22 @@
   },
   {
     "tipo": "corteo",
-    "titolo": "Manifestazione nazionale USB contro carovita e riarmo",
+    "titolo": "Manifestazione nazionale USB contro guerra e carovita, con spezzone giovanile",
     "data": "2026-12-12",
-    "ora_inizio": null,
+    "ora_inizio": "14:00",
     "ora_fine": null,
     "comune": "Roma",
     "provincia": "RM",
     "regione": "Lazio",
-    "luogo": "",
-    "lat": 41.9028,
-    "lng": 12.4964,
-    "posizione_approssimativa": true,
+    "luogo": "Piazza della Repubblica",
+    "lat": 41.9029,
+    "lng": 12.4965,
+    "posizione_approssimativa": false,
     "organizzatori": [
       "USB"
     ],
-    "fonte": "https://www.ilfattoquotidiano.it/2026/11/01/usb-manifestazione-12-dicembre-roma-notizie/8557106/",
-    "note": "Annunciata all'assemblea nazionale USB del 1/11; luogo e orario non ancora comunicati: Roma centro"
+    "fonte": "https://www.infoaut.org/bisogni/12-dicembre-di-nuovo-in-piazza",
+    "note": "Concentramento 14:00 in piazza della Repubblica. Spezzone giovanile (studenti universitari e medi) parte alle 12:30 da piazzale Aldo Moro (Sapienza)."
   },
   {
     "tipo": "sciopero_categoria",
