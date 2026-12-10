@@ -2,31 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-09-torino-assemblea-01",
-      "tipo": "assemblea",
-      "titolo": "Incontro sulla \"Clown Army\", azione nonviolenta di piazza",
-      "data": "2026-12-09",
-      "ora_inizio": "20:30",
-      "ora_fine": "22:30",
-      "comune": "Torino",
-      "provincia": "TO",
-      "regione": "Piemonte",
-      "luogo": "Largo Maurizio Vitale 113",
-      "lat": 45.07942,
-      "lng": 7.69862,
-      "posizione_approssimativa": 0,
-      "organizzatori": [
-        "Manituana - Laboratorio Culturale Autogestito"
-      ],
-      "fonte": "https://gancio.cisti.org/event/arruolamento-clown-army-2",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-10-27T17:17:56",
-      "gruppo": "g-3babbc14dce7",
-      "sottotipo": null,
-      "ci_saro": 0
-    },
-    {
       "id": "2026-12-10-salerno-presidio-01",
       "tipo": "presidio",
       "titolo": "Presidio per la vertenza Fonderie Pisano davanti al Comune",
@@ -50,6 +25,29 @@
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
+    },
+    {
+      "id": "2026-12-10-torino-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Presidio Fiom Cgil Stellantis Mirafiori",
+      "data": "2026-12-10",
+      "ora_inizio": "10:00",
+      "ora_fine": null,
+      "comune": "Torino",
+      "provincia": "TO",
+      "regione": "Piemonte",
+      "luogo": "Corso Enrico Tazzoli 75. Porta 2 Stellantis Mirafiori",
+      "lat": 45.03174,
+      "lng": 7.63546,
+      "posizione_approssimativa": 0,
+      "organizzatori": [],
+      "fonte": "https://www.instagram.com/reel/Dguf6NzK0xC/",
+      "stato": "da_verificare",
+      "conferme": 1,
+      "aggiornato_il": "2026-12-10T00:30:43",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": 1
     },
     {
       "id": "2026-12-10-roma-presidio-01",
@@ -1384,8 +1382,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-09T17:40:21",
+  "ultimo_aggiornamento": "2026-12-10T00:30:43",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-09T18:47:39Z"
+  "copia_del": "2026-12-10T08:11:27Z"
 }
