@@ -1,83 +1,6 @@
 [
   {
     "tipo": "presidio",
-    "titolo": "Presidio per la Palestina davanti alla Prefettura",
-    "data": "2026-12-10",
-    "ora_inizio": "17:00",
-    "ora_fine": null,
-    "comune": "Cuneo",
-    "provincia": "CN",
-    "regione": "Piemonte",
-    "luogo": "Prefettura, via Roma 3",
-    "lat": 44.393,
-    "lng": 7.549,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Rete cuneese per la Palestina",
-      "Donne in cammino per la pace"
-    ],
-    "fonte": "https://www.targatocn.it/2026/12/08/leggi-notizia/argomenti/attualita/articolo/cuneo-il-10-dicembre-manifestazione-per-la-palestina-davanti-alla-prefettura.html",
-    "note": "Giornata dei diritti umani; presidio poi breve corteo fino alla Torre Civica."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio per la Cisgiordania davanti alla Prefettura",
-    "data": "2026-12-10",
-    "ora_inizio": "11:00",
-    "ora_fine": null,
-    "comune": "La Spezia",
-    "provincia": "SP",
-    "regione": "Liguria",
-    "luogo": "Prefettura, via Vittorio Veneto 2",
-    "lat": 44.1059,
-    "lng": 9.8236,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "Rete spezzina Pace e Disarmo"
-    ],
-    "fonte": "https://www.cittadellaspezia.com/2026/12/09/cisgiordania-presidio-della-rete-pace-e-disarmo-sotto-la-prefettura-chiesto-un-incontro-con-il-prefetto-685201",
-    "note": "Presidio nell'ambito di una mobilitazione nazionale; richiesta di incontro con il prefetto."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio dei lavoratori INAF davanti alla sede centrale",
-    "data": "2026-12-10",
-    "ora_inizio": "10:00",
-    "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Sede centrale INAF, Monte Mario",
-    "lat": 41.923,
-    "lng": 12.452,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Flc Cgil"
-    ],
-    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
-    "note": "Presidio del personale dell'Istituto Nazionale di Astrofisica, sede di Monte Mario."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio per la vertenza Fonderie Pisano davanti al Comune",
-    "data": "2026-12-10",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Salerno",
-    "provincia": "SA",
-    "regione": "Campania",
-    "luogo": "Comune di Salerno",
-    "lat": 40.677,
-    "lng": 14.756,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Fiom Cgil"
-    ],
-    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
-    "note": "Presidio dei lavoratori Fonderie Pisano davanti al Comune di Salerno; orario non indicato."
-  },
-  {
-    "tipo": "presidio",
     "titolo": "Presidio del lavoro agricolo davanti alla Prefettura",
     "data": "2026-12-11",
     "ora_inizio": null,
@@ -616,6 +539,27 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale dei vigili del fuoco",
+    "data": "2026-12-19",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "CONAPO",
+      "FNS CISL",
+      "CONFSAL VVF"
+    ],
+    "fonte": "https://www.lanazione.it/economia/vigili-del-fuoco-in-sciopero-il-19-dicembre-aderiscono-anche-quelli-di-firenze-v1ti075c",
+    "note": "Nazionale: 10-14 per il personale turnista, intera giornata per gli altri. Nessun presidio indicato; posizione a Roma centro. Adesione anche a Firenze."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero Poste Italiane in Emilia-Romagna",
     "data": "2026-12-21",
     "ora_inizio": null,
@@ -713,6 +657,25 @@
     "fonte": "https://www.lametino.it/ultimora/la-festa-non-si-vende-annunciato-sciopero-nel-commercio-in-calabria.html",
     "note": "Sciopero regionale commercio e grande distribuzione, intero turno. Posizione: capoluogo.",
     "gruppo": "commercio-calabria-festivi"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero della tranvia di Firenze",
+    "data": "2027-01-08",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Firenze centro",
+    "lat": 43.7731,
+    "lng": 11.256,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "COBAS Lavoro Privato"
+    ],
+    "fonte": "https://scioperiitalia.it/calendario/2027-01",
+    "note": "24 ore, Gest servizio tranvia di Firenze (dati MIT riportati da scioperiitalia)."
   },
   {
     "tipo": "sciopero_categoria",
@@ -933,6 +896,26 @@
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
     "note": "24 ore, controllo del traffico aereo"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale ferroviario e del trasporto pubblico locale",
+    "data": "2027-01-21",
+    "ora_inizio": "21:00",
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "CUB Trasporti",
+      "SGB Ferrovie"
+    ],
+    "fonte": "https://scioperiitalia.it/calendario/2027-01",
+    "note": "Ferrovie dalle 21:00 del 21/1 alle 20:59 del 22/1; TPL intera giornata del 22/1. Nazionale, posizione a Roma centro."
   },
   {
     "tipo": "sciopero_categoria",
