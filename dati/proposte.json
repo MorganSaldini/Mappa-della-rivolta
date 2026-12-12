@@ -1,26 +1,5 @@
 [
   {
-    "tipo": "presidio",
-    "titolo": "Presidio del lavoro agricolo davanti alla Prefettura",
-    "data": "2026-12-11",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "L'Aquila",
-    "provincia": "AQ",
-    "regione": "Abruzzo",
-    "luogo": "Prefettura",
-    "lat": 42.3506,
-    "lng": 13.3995,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Flai Cgil",
-      "Fai Cisl",
-      "Uila Uil"
-    ],
-    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
-    "note": "Presidio dei lavoratori agricoli; orario e indirizzo non indicati."
-  },
-  {
     "tipo": "corteo",
     "titolo": "Manifestazione nazionale CGIL \"Una e indivisibile. L'Italia riparte dal Mezzogiorno\"",
     "data": "2026-12-12",
@@ -294,6 +273,29 @@
     "note": "Sciopero locale trasporto pubblico; orari non indicati."
   },
   {
+    "tipo": "presidio",
+    "titolo": "Presidio dei lavoratori Arpal davanti al Consiglio regionale",
+    "data": "2026-12-15",
+    "ora_inizio": "09:30",
+    "ora_fine": null,
+    "comune": "Genova",
+    "provincia": "GE",
+    "regione": "Liguria",
+    "luogo": "Sede del Consiglio regionale della Liguria, via Fieschi",
+    "lat": 44.4047,
+    "lng": 8.9369,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "RSU Arpal",
+      "FP CGIL Liguria",
+      "UIL FPL Liguria",
+      "ANAAO",
+      "SGC"
+    ],
+    "fonte": "https://www.savonanews.it/2026/12/11/leggi-notizia/argomenti/attualit/articolo/arpal-protesta-per-il-finanziamento-in-ritardo-presidio-dei-lavoratori-in-regione.html",
+    "note": "Protesta per il mancato finanziamento completo di Arpal dal fondo sanitario regionale."
+  },
+  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero del trasporto merci a Livorno",
     "data": "2026-12-15",
@@ -478,6 +480,47 @@
     "note": "Filt, Fit, Ugl: 8 ore 9:01-16:59. Uiltrasporti: equipaggi dalle 3:00 del 16 alle 2:00 del 17. Nazionale"
   },
   {
+    "tipo": "presidio",
+    "titolo": "Presidio della formazione professionale per il rinnovo del contratto",
+    "data": "2026-12-16",
+    "ora_inizio": "10:30",
+    "ora_fine": "13:30",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Piazza Capranica",
+    "lat": 41.9002,
+    "lng": 12.4776,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "FLC CGIL",
+      "CISL Scuola",
+      "UIL Scuola RUA"
+    ],
+    "fonte": "https://www.ascuolaoggi.com/post/formazione-professionale-sindacati-in-presidio-il-16-dicembre-a-roma-per-il-rinnovo-del-contratto",
+    "note": "Presidio vicino a Montecitorio per rinnovo del contratto e risorse alla formazione professionale."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sciopero dei dipendenti comunali e presidio davanti al Municipio",
+    "data": "2026-12-16",
+    "ora_inizio": "12:00",
+    "ora_fine": "14:00",
+    "comune": "Vasto",
+    "provincia": "CH",
+    "regione": "Abruzzo",
+    "luogo": "Municipio, piazza Barbacani",
+    "lat": 42.1121,
+    "lng": 14.7079,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FP CGIL",
+      "UIL FP"
+    ],
+    "fonte": "https://videocitta.media/2026/12/03/vasto-proclamato-lo-sciopero-dei-dipendenti-comunali-il-16-dicembre-presidio-davanti-al-municipio/",
+    "note": "Sciopero di 2 ore dei dipendenti del Comune di Vasto con presidio; coordinate indicative della piazza."
+  },
+  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero nazionale degli appalti ferroviari",
     "data": "2026-12-17",
@@ -493,6 +536,46 @@
     "organizzatori": [],
     "fonte": "https://www.money.it/scioperi-dicembre-2026-il-calendario-di-treni-aerei-e-metro-il-4-dicembre-si-ferma-tutto",
     "note": "Nazionale; orari e sigle non indicati dalla fonte"
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio FLC CGIL per salari e precariato",
+    "data": "2026-12-17",
+    "ora_inizio": "12:00",
+    "ora_fine": "16:00",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Piazza Capranica",
+    "lat": 41.9002,
+    "lng": 12.4776,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "FLC CGIL"
+    ],
+    "fonte": "https://orizzonteinsegnanti.it/flc-cgil-indice-presidio-a-roma-per-salari-e-precariato/",
+    "note": "Presidio nazionale del settore conoscenza su salari e precariato."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale del personale Ales nei musei",
+    "data": "2026-12-18",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Firenze centro",
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filcams CGIL",
+      "Fisascat CISL",
+      "UILTuCS"
+    ],
+    "fonte": "https://cgilfirenze.it/2026/12/ales-lavoratori-a-rischio-assemblee-presidio-a-firenze-18-dicembre-sciopero/",
+    "note": "Sciopero nazionale per l'intero turno su tutte le commesse Ales; in Toscana 353 addetti (307 a Firenze). Nessun presidio indicato."
   },
   {
     "tipo": "sciopero_categoria",
@@ -536,6 +619,25 @@
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
     "note": "4 ore, trasporto merci, azienda di Volla; confermato da skuola.net"
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Corteo cittadino sul diritto all'abitare e il caro affitti",
+    "data": "2026-12-19",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Arrivo previsto a Palazzo Vecchio",
+    "lat": 43.7693,
+    "lng": 11.2558,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Assemblea per lo Sciopero"
+    ],
+    "fonte": "https://www.cpafisud.org/appuntamenti-definitivi-di-lotta-e-solidarieta/",
+    "note": "Fonte di un centro sociale; partenza e orario non indicati. Verificare percorso e agibilità di piazza Signoria."
   },
   {
     "tipo": "sciopero_categoria",
