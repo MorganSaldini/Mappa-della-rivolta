@@ -15,11 +15,14 @@ const css = cssBase.replace('height:1920px', 'height:1350px') + `.m{top:70px}.k{
 .pl{display:grid;grid-template-columns:230px 1fr;gap:26px;padding:34px 0;border-top:2px solid #d8d2c8}.pl em{font:800 64px/.95 T;font-style:normal;text-transform:uppercase;color:#c8322a}.pl p{font:600 38px/1.28 C}.pl p b{display:block;font:800 52px/1.05 T;text-transform:uppercase;margin-bottom:6px}`;
 const S = [
 // 1. copertina
-`<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff;padding:180px 70px 0"><p class="k" style="color:#ff8f86">Oggi, sabato 12 dicembre</p>
-<p style="font:800 176px/.84 T;text-transform:uppercase;margin:18px 0 0">Due piazze,<br><span style="color:#ffd166">i numeri<br>dietro</span></p>
-<svg viewBox="0 0 ${W} ${H}" style="position:absolute;right:10px;top:560px;width:480px;height:558px"><path d="${pathItalia}" fill="#34313a"/>${pin(PT.rm, COL.corteo)}${pin(PT.cs, COL.corteo)}</svg>
-<div style="position:absolute;left:70px;top:820px;width:560px"><p class="tx" style="color:#e8e4dd">A Roma si parla di carovita.<br>A Cosenza si parla del Sud.</p><p class="tx" style="color:#8a8590;margin-top:18px">Abbiamo guardato i dati.</p></div>
-<p style="position:absolute;left:70px;bottom:60px;font:700 36px T;letter-spacing:.1em;text-transform:uppercase;color:#ff8f86">Scorri →</p></div>`,
+`<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff">
+<div style="position:absolute;left:70px;right:70px;top:170px"><p class="k" style="color:#ff8f86">Oggi, sabato 12 dicembre</p>
+<p style="font:800 132px/.86 T;text-transform:uppercase;margin-top:14px">Due piazze,<br><span style="color:#ffd166">i numeri dietro</span></p></div>
+<div style="position:absolute;left:0;right:0;top:560px;height:330px;background:#c8322a;display:flex;align-items:center;padding:0 70px;gap:40px">
+<p style="font:800 210px/.8 T;text-transform:uppercase;letter-spacing:-.01em">Roma</p><div><p style="font:700 34px T;letter-spacing:.12em;text-transform:uppercase;color:#ffd5d1">Ore 14 · USB</p><p style="font:800 76px/.92 T;text-transform:uppercase;margin-top:8px">Il carovita</p></div></div>
+<div style="position:absolute;left:0;right:0;top:890px;height:330px;background:#d96b00;display:flex;align-items:center;padding:0 70px;gap:40px">
+<p style="font:800 170px/.8 T;text-transform:uppercase;letter-spacing:-.01em">Cosenza</p><div><p style="font:700 34px T;letter-spacing:.12em;text-transform:uppercase;color:#ffe2c2">Ore 12 · Cgil</p><p style="font:800 76px/.92 T;text-transform:uppercase;margin-top:8px">Il Sud</p></div></div>
+<p style="position:absolute;left:70px;bottom:52px;font:700 36px T;letter-spacing:.1em;text-transform:uppercase;color:#ff8f86">Scorri: prezzi, stipendi, Sud →</p></div>`,
 // 2. prezzi
 `<div style="position:absolute;inset:0;background:#f6f3ee;padding:190px 80px 0"><p class="k">I prezzi</p>
 <p class="big" style="color:#c8322a;margin-top:30px">+5,5%</p><p class="cap">in un anno</p>
@@ -48,9 +51,9 @@ const S = [
 <p style="font:600 30px/1.4 C;color:#6a6670;margin-top:30px">A Cosenza il centro è chiuso al traffico dalle 11 alle 18 circa. Ore e luoghi possono cambiare: controlla la scheda sulla mappa.</p>
 <p class="src" style="color:#6a6670">Fonti: schede della mappa, cgil.it, usb.it, Polizia Municipale di Cosenza (via CalabriaNews24), Contropiano.</p></div>`,
 // 6. chiusura
-`<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff;padding:200px 80px 0"><p class="k" style="color:#ff8f86">Per capire</p><p style="font:800 112px/.9 T;text-transform:uppercase;margin-top:16px">I numeri non<br>danno ragione<br>a nessuno.</p>
-<p class="tx" style="margin-top:34px;color:#e8e4dd">Servono a capire di cosa si parla in piazza. Poi ognuno si fa la sua idea.</p>
-<p style="font:800 76px/.95 T;text-transform:uppercase;margin-top:60px">Condividi con chi<br><span style="color:#ff5a4e">oggi scende in piazza.</span></p>
+`<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff;padding:200px 80px 0"><p class="k" style="color:#ff8f86">In sintesi</p><p style="font:800 96px/.9 T;text-transform:uppercase;margin-top:16px">I numeri<br>parlano.<br><span style="color:#ffd166">Oggi parlano<br>le piazze.</span></p>
+<p class="tx" style="margin-top:34px;color:#e8e4dd">Prezzi che corrono, stipendi che restano indietro, un Sud che si svuota.</p>
+<p style="font:800 64px/.95 T;text-transform:uppercase;margin-top:40px">Condividi con chi<br><span style="color:#ff5a4e">oggi scende in piazza.</span></p>
 <div style="display:inline-flex;align-items:center;gap:22px;margin-top:44px;background:#fff;color:#1c1b1f;padding:20px 34px;border-radius:60px;font:800 50px T"><span style="background:#c8322a;color:#fff;border-radius:40px;padding:4px 22px;font-size:38px">+ Segui</span>@mappadellarivolta</div>
 <p style="font:600 30px C;margin-top:30px;color:#e8e4dd">♥ Gratis e senza pubblicità: se puoi, sostienila con un caffè.</p>
 <p class="src" style="color:#b3ada4;font-size:23px">Fonti: Istat (30/10 e 30/11/2026), Svimez (10/11/2026), schede della mappa, cgil.it, usb.it. La mappa riporta informazioni pubbliche con la loro fonte.</p></div>`];
