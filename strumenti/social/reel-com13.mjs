@@ -5,7 +5,7 @@
 // Vedi bozze/2026-12-13-1915.md.
 import { execSync } from 'node:child_process'; import { chromium } from 'playwright-core';
 import { cssBase, rendi, pathItalia, W, H, CHROME, COL, xy } from './motore.mjs';
-const NUMERI = []; // es. [['50mila', 'in piazza a Cosenza.', 'Secondo la Cgil'], ['…', 'in corteo a Roma.', 'Secondo l\'USB']]
+const NUMERI = [['30mila', 'a Cosenza.', 'Secondo la Cgil · oltre 12mila per la Gazzetta del Sud'], ['100mila', 'a Roma.', 'Secondo i promotori (USB e collettivi studenteschi)']]; // es. [['50mila', 'in piazza a Cosenza.', 'Secondo la Cgil'], ['…', 'in corteo a Roma.', 'Secondo l\'USB']]
 const PROSSIMI = [[COL.sciopero_categoria, 'Lun 14 dic', 'Otto scioperi locali', 'Rifiuti, bus, gas, merci e aeroporti, da Torino a Crotone.'], [COL.sciopero_categoria, 'Mer 16 dic', 'Treni Italo', 'Il grosso dalle 9 alle 17.'], [COL.sciopero_categoria, 'Ven 18 dic', 'Scuola', 'Sciopero nazionale di un sindacato di base. Poi la tregua di Natale.']];
 const SC = ['s0', 's1', 's2', ...(NUMERI.length ? ['s3'] : []), 's4', 's5'];
 const DUR = { s0: 3.0, s1: 5.0, s2: 4.6, s3: 4.6, s4: 4.6, s5: 4.2 };
