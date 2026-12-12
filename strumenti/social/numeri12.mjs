@@ -18,7 +18,7 @@ const S = [
 `<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff;padding:180px 70px 0"><p class="k" style="color:#ff8f86">Oggi, sabato 12 dicembre</p>
 <p style="font:800 176px/.84 T;text-transform:uppercase;margin:18px 0 0">Due piazze,<br><span style="color:#ffd166">i numeri<br>dietro</span></p>
 <svg viewBox="0 0 ${W} ${H}" style="position:absolute;right:10px;top:560px;width:480px;height:558px"><path d="${pathItalia}" fill="#34313a"/>${pin(PT.rm, COL.corteo)}${pin(PT.cs, COL.corteo)}</svg>
-<div style="position:absolute;left:70px;top:820px;width:520px"><p class="tx" style="color:#e8e4dd">A Roma si parla di carovita. A Cosenza si parla del Sud.</p><p class="tx" style="color:#8a8590;margin-top:18px">Siamo andati a vedere i dati.</p></div>
+<div style="position:absolute;left:70px;top:820px;width:560px"><p class="tx" style="color:#e8e4dd">A Roma si parla di carovita.<br>A Cosenza si parla del Sud.</p><p class="tx" style="color:#8a8590;margin-top:18px">Abbiamo guardato i dati.</p></div>
 <p style="position:absolute;left:70px;bottom:60px;font:700 36px T;letter-spacing:.1em;text-transform:uppercase;color:#ff8f86">Scorri →</p></div>`,
 // 2. prezzi
 `<div style="position:absolute;inset:0;background:#f6f3ee;padding:190px 80px 0"><p class="k">I prezzi</p>
@@ -44,13 +44,15 @@ const S = [
 // 5. oggi dove
 `<div style="position:absolute;inset:0;background:#f6f3ee;padding:180px 80px 0"><p class="k">Oggi, sulla mappa</p><p style="font:800 108px/.9 T;text-transform:uppercase;margin:12px 0 30px">Dove e quando</p>
 <div class="pl"><em>Ore 12<br><small style="font-size:40px;color:#1c1b1f">Cosenza</small></em><p><b>Manifestazione nazionale Cgil</b>Ritrovo in piazza Loreto, comizio in piazza dei Bruzi. Si chiude verso le 17.</p></div>
-<div class="pl" style="border-bottom:2px solid #d8d2c8"><em>Ore 14<br><small style="font-size:40px;color:#1c1b1f">Roma</small></em><p><b>Manifestazione nazionale USB</b>Concentramento in piazza della Repubblica.</p></div>
+<div class="pl" style="border-bottom:2px solid #d8d2c8"><em>Ore 14<br><small style="font-size:40px;color:#1c1b1f">Roma</small></em><p><b>Manifestazione nazionale USB</b>Da piazza della Repubblica per via Cavour, via Labicana e via Merulana fino a piazza San Giovanni. Corteo giovanile dalla Sapienza alle 12:30.</p></div>
 <p style="font:600 30px/1.4 C;color:#6a6670;margin-top:30px">A Cosenza il centro è chiuso al traffico dalle 11 alle 18 circa. Ore e luoghi possono cambiare: controlla la scheda sulla mappa.</p>
-<p class="src" style="color:#6a6670">Fonti: schede della mappa, cgil.it, usb.it, Polizia Municipale di Cosenza (via CalabriaNews24), Vivere Ancona.</p></div>`,
+<p class="src" style="color:#6a6670">Fonti: schede della mappa, cgil.it, usb.it, Polizia Municipale di Cosenza (via CalabriaNews24), Contropiano.</p></div>`,
 // 6. chiusura
 `<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff;padding:200px 80px 0"><p class="k" style="color:#ff8f86">Per capire</p><p style="font:800 112px/.9 T;text-transform:uppercase;margin-top:16px">I numeri non<br>danno ragione<br>a nessuno.</p>
 <p class="tx" style="margin-top:34px;color:#e8e4dd">Servono a capire di cosa si parla in piazza. Poi ognuno si fa la sua idea.</p>
-<div style="display:inline-flex;align-items:center;gap:22px;margin-top:56px;background:#fff;color:#1c1b1f;padding:20px 34px;border-radius:60px;font:800 50px T"><span style="background:#c8322a;color:#fff;border-radius:40px;padding:4px 22px;font-size:38px">+ Segui</span>@mappadellarivolta</div>
+<p style="font:800 76px/.95 T;text-transform:uppercase;margin-top:60px">Condividi con chi<br><span style="color:#ff5a4e">oggi scende in piazza.</span></p>
+<div style="display:inline-flex;align-items:center;gap:22px;margin-top:44px;background:#fff;color:#1c1b1f;padding:20px 34px;border-radius:60px;font:800 50px T"><span style="background:#c8322a;color:#fff;border-radius:40px;padding:4px 22px;font-size:38px">+ Segui</span>@mappadellarivolta</div>
+<p style="font:600 30px C;margin-top:30px;color:#e8e4dd">♥ Gratis e senza pubblicità: se puoi, sostienila con un caffè.</p>
 <p class="src" style="color:#b3ada4;font-size:23px">Fonti: Istat (30/10 e 30/11/2026), Svimez (10/11/2026), schede della mappa, cgil.it, usb.it. La mappa riporta informazioni pubbliche con la loro fonte.</p></div>`];
 const b = await chromium.launch({ executablePath: CHROME, args: ['--lang=it-IT'] });
 const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
