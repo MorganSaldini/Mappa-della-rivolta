@@ -1,62 +1,5 @@
 [
   {
-    "tipo": "corteo",
-    "titolo": "Manifestazione nazionale CGIL \"Una e indivisibile. L'Italia riparte dal Mezzogiorno\"",
-    "data": "2026-12-12",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Cosenza",
-    "provincia": "CS",
-    "regione": "Calabria",
-    "luogo": null,
-    "lat": 39.2988,
-    "lng": 16.254,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Cgil"
-    ],
-    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
-    "note": "Corteo nazionale con comizio conclusivo; orario e percorso non indicati dalla fonte."
-  },
-  {
-    "tipo": "corteo",
-    "titolo": "Manifestazione nazionale USB contro guerra e carovita",
-    "data": "2026-12-12",
-    "ora_inizio": "14:00",
-    "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Piazza della Repubblica",
-    "lat": 41.9029,
-    "lng": 12.4965,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "USB"
-    ],
-    "fonte": "https://www.infoaut.org/bisogni/12-dicembre-di-nuovo-in-piazza",
-    "note": "Concentramento alle 14:00 in piazza della Repubblica; delegazioni da tutta Italia.",
-    "gruppo": "usb-roma-2026-12-12"
-  },
-  {
-    "tipo": "corteo",
-    "titolo": "Spezzone giovanile dalla Sapienza",
-    "data": "2026-12-12",
-    "ora_inizio": "12:30",
-    "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Piazzale Aldo Moro (Sapienza)",
-    "lat": 41.903,
-    "lng": 12.5145,
-    "posizione_approssimativa": false,
-    "organizzatori": [],
-    "fonte": "https://www.infoaut.org/bisogni/12-dicembre-di-nuovo-in-piazza",
-    "gruppo": "usb-roma-2026-12-12",
-    "note": "Studenti universitari e medi partono alle 12:30 e raggiungono il corteo nazionale USB in piazza della Repubblica."
-  },
-  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero dell'igiene ambientale ad Andria",
     "data": "2026-12-14",
@@ -239,6 +182,28 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del personale CSP a Civitavecchia",
+    "data": "2026-12-15",
+    "ora_inizio": "08:30",
+    "ora_fine": "12:30",
+    "comune": "Civitavecchia",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": null,
+    "lat": 42.0936,
+    "lng": 11.7967,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "USB Lavoro Privato",
+      "FILT-CGIL",
+      "FIT-CISL",
+      "UILT-UIL"
+    ],
+    "fonte": "https://www.napolike.it/scioperi-trasporti-dicembre-2026",
+    "note": "4 ore, personale della società CSP; settore non specificato dalla fonte. Posizione indicativa (centro città)."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero del trasporto merci a Firenze",
     "data": "2026-12-15",
     "ora_inizio": null,
@@ -312,6 +277,23 @@
     "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
     "note": "Sciopero di 24 ore di aziende di trasporto merci su gomma tra Firenze e Livorno.",
     "gruppo": "merci-toscana-2026-12-15"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero MNS Trasporti alla sede GLS di Pratosardo",
+    "data": "2026-12-15",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Nuoro",
+    "provincia": "NU",
+    "regione": "Sardegna",
+    "luogo": "Zona industriale di Pratosardo",
+    "lat": 40.327,
+    "lng": 9.381,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://www.napolike.it/scioperi-trasporti-dicembre-2026",
+    "note": "Trasporto merci, ambito locale; orari e sigle non indicati dalla fonte. Posizione indicativa."
   },
   {
     "ora_inizio": null,
@@ -440,7 +422,7 @@
     "luogo": "",
     "posizione_approssimativa": true,
     "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del personale ANM di Napoli",
+    "titolo": "Sciopero del trasporto pubblico a Napoli (ANM, Air Campania, EAV)",
     "data": "2026-12-16",
     "comune": "Napoli",
     "provincia": "NA",
@@ -452,10 +434,11 @@
       "FIT-CISL",
       "UILT-UIL",
       "UGL-FNA",
-      "FAISA-CISAL"
+      "FAISA-CISAL",
+      "ORSA Autoferro TPL"
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
-    "note": "4 ore, trasporto pubblico locale (metro, funicolari, bus); posizione indicativa | money.it 25/11 dà ANM revocato, scioperiitalia lo elenca 11-15: verificare. Unito: Air Campania 24 ore (money.it) Anch"
+    "note": "ANM 4 ore 11-15 (revoca data da money.it, da verificare); Air Campania 24 ore; EAV (ORSA, scioperiitalia.it). Posizione indicativa."
   },
   {
     "tipo": "sciopero_categoria",
@@ -805,6 +788,26 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale Altmann Rail Traction Italia (merci su rotaia)",
+    "data": "2027-01-09",
+    "ora_inizio": "02:01",
+    "ora_fine": "04:00",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FIT-CISL",
+      "ORSA Ferrovie"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-01",
+    "note": "Trasporto merci su rotaia, nazionale, 2 ore nella notte. Nessun luogo indicato: posizione a Roma centro."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero del personale AMAT di Palermo",
     "data": "2027-01-10",
     "ora_inizio": "09:30",
@@ -998,6 +1001,30 @@
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
     "note": "24 ore, controllo del traffico aereo"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero FS Security in Liguria",
+    "data": "2027-01-20",
+    "ora_inizio": "09:01",
+    "ora_fine": "17:00",
+    "comune": "Genova",
+    "provincia": "GE",
+    "regione": "Liguria",
+    "luogo": null,
+    "lat": 44.4056,
+    "lng": 8.9463,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FILT-CGIL",
+      "FIT-CISL",
+      "UILT-UIL",
+      "UGL",
+      "FAST",
+      "ORSA Ferrovie"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-01",
+    "note": "Trasporto ferroviario, personale FS Security in Liguria (Genova, Imperia, La Spezia, Savona). Posizione indicativa."
   },
   {
     "tipo": "sciopero_categoria",
