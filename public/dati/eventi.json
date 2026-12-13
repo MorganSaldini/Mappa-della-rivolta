@@ -2,56 +2,6 @@
   "ok": true,
   "eventi": [
     {
-      "id": "2026-12-12-roma-corteo-01",
-      "tipo": "corteo",
-      "titolo": "Manifestazione nazionale USB contro carovita e riarmo",
-      "data": "2026-12-12",
-      "ora_inizio": null,
-      "ora_fine": null,
-      "comune": "Roma",
-      "provincia": "RM",
-      "regione": "Lazio",
-      "luogo": "",
-      "lat": 41.9028,
-      "lng": 12.4964,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "USB"
-      ],
-      "fonte": "https://www.ilfattoquotidiano.it/2026/11/01/usb-manifestazione-12-dicembre-roma-notizie/8557106/",
-      "stato": "verificato",
-      "conferme": 1,
-      "aggiornato_il": "2026-11-03T16:36:55",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": 9
-    },
-    {
-      "id": "2026-12-12-cosenza-corteo-01",
-      "tipo": "corteo",
-      "titolo": "Manifestazione nazionale CGIL \"Una e indivisibile. L'Italia riparte dal Mezzogiorno\"",
-      "data": "2026-12-12",
-      "ora_inizio": null,
-      "ora_fine": null,
-      "comune": "Cosenza",
-      "provincia": "CS",
-      "regione": "Calabria",
-      "luogo": "",
-      "lat": 39.2988,
-      "lng": 16.254,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "Cgil"
-      ],
-      "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-7-13-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-h78xjwbb",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-12-09T17:39:33",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
       "id": "2026-12-13-marino-corteo-01",
       "tipo": "corteo",
       "titolo": "Corteo contro la chiusura di bibliopop",
@@ -469,6 +419,35 @@
       "ci_saro": 0
     },
     {
+      "id": "2026-12-15-genova-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Presidio dei lavoratori Arpal davanti al Consiglio regionale",
+      "data": "2026-12-15",
+      "ora_inizio": "09:30",
+      "ora_fine": null,
+      "comune": "Genova",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "luogo": "Sede del Consiglio regionale della Liguria, via Fieschi",
+      "lat": 44.4047,
+      "lng": 8.9369,
+      "posizione_approssimativa": 0,
+      "organizzatori": [
+        "RSU Arpal",
+        "FP CGIL Liguria",
+        "UIL FPL Liguria",
+        "ANAAO",
+        "SGC"
+      ],
+      "fonte": "https://www.savonanews.it/2026/12/11/leggi-notizia/argomenti/attualit/articolo/arpal-protesta-per-il-finanziamento-in-ritardo-presidio-dei-lavoratori-in-regione.html",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-12T13:00:29",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-16-genova-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero del personale AMT di Genova",
@@ -600,6 +579,33 @@
       "ci_saro": null
     },
     {
+      "id": "2026-12-16-roma-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Presidio della formazione professionale per il rinnovo del contratto",
+      "data": "2026-12-16",
+      "ora_inizio": "10:30",
+      "ora_fine": "13:30",
+      "comune": "Roma",
+      "provincia": "RM",
+      "regione": "Lazio",
+      "luogo": "Piazza Capranica",
+      "lat": 41.9002,
+      "lng": 12.4776,
+      "posizione_approssimativa": 0,
+      "organizzatori": [
+        "FLC CGIL",
+        "CISL Scuola",
+        "UIL Scuola RUA"
+      ],
+      "fonte": "https://www.ascuolaoggi.com/post/formazione-professionale-sindacati-in-presidio-il-16-dicembre-a-roma-per-il-rinnovo-del-contratto",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-12T13:00:33",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-16-napoli-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero del personale ANM di Napoli",
@@ -655,6 +661,32 @@
       "ci_saro": null
     },
     {
+      "id": "2026-12-16-vasto-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Sciopero dei dipendenti comunali e presidio davanti al Municipio",
+      "data": "2026-12-16",
+      "ora_inizio": "12:00",
+      "ora_fine": "14:00",
+      "comune": "Vasto",
+      "provincia": "CH",
+      "regione": "Abruzzo",
+      "luogo": "Municipio, piazza Barbacani",
+      "lat": 42.1121,
+      "lng": 14.7079,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "FP CGIL",
+        "UIL FP"
+      ],
+      "fonte": "https://videocitta.media/2026/12/03/vasto-proclamato-lo-sciopero-dei-dipendenti-comunali-il-16-dicembre-presidio-davanti-al-municipio/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-12T13:00:35",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-17-roma-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero nazionale degli appalti ferroviari",
@@ -673,6 +705,58 @@
       "stato": "verificato",
       "conferme": 0,
       "aggiornato_il": "2026-12-01T00:07:32",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2026-12-17-roma-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Presidio FLC CGIL per salari e precariato",
+      "data": "2026-12-17",
+      "ora_inizio": "12:00",
+      "ora_fine": "16:00",
+      "comune": "Roma",
+      "provincia": "RM",
+      "regione": "Lazio",
+      "luogo": "Piazza Capranica",
+      "lat": 41.9002,
+      "lng": 12.4776,
+      "posizione_approssimativa": 0,
+      "organizzatori": [
+        "FLC CGIL"
+      ],
+      "fonte": "https://orizzonteinsegnanti.it/flc-cgil-indice-presidio-a-roma-per-salari-e-precariato/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-12T13:00:37",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2026-12-18-firenze-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero nazionale del personale Ales nei musei",
+      "data": "2026-12-18",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Firenze",
+      "provincia": "FI",
+      "regione": "Toscana",
+      "luogo": "Firenze centro",
+      "lat": 43.7696,
+      "lng": 11.2558,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Filcams CGIL",
+        "Fisascat CISL",
+        "UILTuCS"
+      ],
+      "fonte": "https://cgilfirenze.it/2026/12/ales-lavoratori-a-rischio-assemblee-presidio-a-firenze-18-dicembre-sciopero/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-12T13:00:38",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -756,6 +840,31 @@
       "ci_saro": null
     },
     {
+      "id": "2026-12-19-firenze-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Corteo cittadino sul diritto all'abitare e il caro affitti",
+      "data": "2026-12-19",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Firenze",
+      "provincia": "FI",
+      "regione": "Toscana",
+      "luogo": "Arrivo previsto a Palazzo Vecchio",
+      "lat": 43.7693,
+      "lng": 11.2558,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Assemblea per lo Sciopero"
+      ],
+      "fonte": "https://www.cpafisud.org/appuntamenti-definitivi-di-lotta-e-solidarieta/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-12T13:00:42",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-21-bologna-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero Poste Italiane in Emilia-Romagna",
@@ -824,7 +933,7 @@
       "aggiornato_il": "2026-10-27T17:17:56",
       "gruppo": "g-3babbc14dce7",
       "sottotipo": null,
-      "ci_saro": null
+      "ci_saro": 1
     },
     {
       "id": "2026-12-25-catanzaro-sciopero_categoria-01",
@@ -1341,8 +1450,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-12T08:30:36",
+  "ultimo_aggiornamento": "2026-12-12T13:00:42",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-12T09:22:27Z"
+  "copia_del": "2026-12-13T01:28:07Z"
 }
