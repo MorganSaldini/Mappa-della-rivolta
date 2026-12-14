@@ -1,7 +1,13 @@
 // Storie 14/12: appello a condividere il post sul voto fuori sede (sfondi con spazi per gli sticker di Instagram)
-import { chromium } from 'playwright-core'; import { cssBase, CHROME } from './motore.mjs';
+import fs from 'node:fs'; import { chromium } from 'playwright-core'; import { cssBase, CHROME } from './motore.mjs';
 const freccia = (r) => `<svg width="150" height="150" viewBox="0 0 100 100" style="transform:rotate(${r}deg)"><path d="M15 20 Q60 20 70 70" fill="none" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/><path d="M52 62 L71 76 L82 54" fill="none" stroke="#ffd166" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const S = {
+ 'st14-1b': `<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff">
+<div style="position:absolute;left:70px;right:70px;top:250px"><p style="font:700 36px T;letter-spacing:.14em;text-transform:uppercase;color:#ff8f86">Un like non basta</p>
+<p style="font:800 118px/.88 T;text-transform:uppercase;margin-top:14px">Mandalo a<br><span style="display:inline-block;background:#c8322a;padding:6px 18px 0;margin:10px 0">3 amici</span><br>fuori sede.</p></div>
+<img src="data:image/png;base64,${fs.readFileSync('out/v14-01.png').toString('base64')}" style="position:absolute;left:250px;top:770px;width:580px;border-radius:20px;transform:rotate(-3deg);box-shadow:0 0 0 8px #fff,0 30px 60px rgba(0,0,0,.6)">
+<p style="position:absolute;left:70px;right:70px;top:1540px;font:600 40px/1.3 C;text-align:center">Hanno tempo fino al 31 dicembre per mandare la domanda.</p>
+<div style="position:absolute;left:0;right:0;top:1640px;text-align:center;font:800 40px T;letter-spacing:.06em;text-transform:uppercase;color:#ffd166">Tocca il link qui sotto ↓</div></div>`,
  'st14-1': `<div style="position:absolute;inset:0;background:#1c1b1f;color:#fff">
 <div style="position:absolute;left:70px;right:70px;top:250px"><p style="font:700 36px T;letter-spacing:.14em;text-transform:uppercase;color:#ff8f86">Un like non basta</p>
 <p style="font:800 118px/.88 T;text-transform:uppercase;margin-top:14px">Mandalo a<br><span style="display:inline-block;background:#c8322a;padding:6px 18px 0;margin:10px 0">3 amici</span><br>fuori sede.</p></div>
