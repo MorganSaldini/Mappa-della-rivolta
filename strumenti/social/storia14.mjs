@@ -17,9 +17,9 @@ const S = {
  'st14-2': `<div style="position:absolute;inset:0;background:#c8322a;color:#fff">
 <div style="position:absolute;left:70px;right:70px;top:250px"><p style="font:700 36px T;letter-spacing:.14em;text-transform:uppercase;color:#ffd5d1">Voto fuori sede</p>
 <p style="font:800 130px/.88 T;text-transform:uppercase;margin-top:14px">Il tempo<br>scorre.</p></div>
-<div style="position:absolute;left:150px;right:150px;top:640px;height:300px;border:6px dashed #ffd5d1;border-radius:36px;display:flex;align-items:center;justify-content:center"><p style="font:700 32px T;letter-spacing:.1em;text-transform:uppercase;color:#ffd5d1;text-align:center">Qui lo sticker<br>Conto alla rovescia</p></div>
+
 <p style="position:absolute;left:70px;right:70px;top:1010px;font:800 70px/.95 T;text-transform:uppercase">Tu sei fuori sede?</p>
-<div style="position:absolute;left:150px;right:150px;top:1120px;height:300px;border:6px dashed #ffd5d1;border-radius:36px;display:flex;align-items:center;justify-content:center"><p style="font:700 32px T;letter-spacing:.1em;text-transform:uppercase;color:#ffd5d1;text-align:center">Qui lo sticker<br>Sondaggio</p></div>
+
 <p style="position:absolute;left:70px;right:70px;top:1470px;font:600 40px/1.3 C;color:#ffe9e6">Se rispondi sì, nel post che abbiamo pubblicato oggi trovi tutti i passaggi.</p></div>`};
 const b = await chromium.launch({ executablePath: CHROME }); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 for (const [k, h] of Object.entries(S)) { await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${cssBase}</style></head><body>${h}<div class="m" style="color:#fff"><i style="${k === 'st14-2' ? 'background:#fff' : ''}"></i>Mappa della Rivolta</div></body></html>`); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: `out/${k}.png` }); }
