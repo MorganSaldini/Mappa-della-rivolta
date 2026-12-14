@@ -7,9 +7,21 @@ const css = cssBase.replace('height:1920px', 'height:1350px') + `.m{top:70px}
 .n{flex:none;width:64px;height:64px;border-radius:50%;background:#c8322a;color:#fff;font:800 40px/64px T;text-align:center}.row b{display:block;font:800 46px/1 T;text-transform:uppercase}.row span{display:block;font:600 32px/1.3 C;margin-top:6px}`;
 const S = [
 // 1 copertina
-`<div class="pg" style="background:#c8322a;color:#fff;padding-top:190px"><p class="k" style="color:#ffd5d1">Elezioni politiche 2027</p>
-<p style="font:800 360px/.8 T;margin-top:30px">31/12</p><p style="font:800 96px/.9 T;text-transform:uppercase;margin-top:20px">Ultimo giorno per<br>votare fuori sede.</p>
-<p class="tx" style="margin-top:34px;color:#ffe9e6">Studi o lavori in un'altra regione? Hai 17 giorni. Scorri: come si fa e come si vota con la nuova legge.</p></div>`,
+`<div class="pg" style="background:#1c1b1f;color:#fff;padding-top:150px">
+<p class="k" style="color:#ff8f86">Elezioni politiche 2027</p>
+<p style="font:800 118px/.86 T;text-transform:uppercase;margin-top:12px">Sei sceso<br>in piazza?<br><span style="color:#ff5a4e">Ora vai a votare.</span></p>
+<div style="position:absolute;left:470px;top:600px;width:520px;height:600px;background:#fbfaf6;color:#1c1b1f;transform:rotate(-5deg);box-shadow:0 24px 50px rgba(0,0,0,.5);padding:34px 36px">
+<div style="position:absolute;top:-26px;left:400px;width:34px;height:90px;border:6px solid #9a9aa2;border-radius:18px"></div>
+<p style="font:700 20px C;color:#6b6770;text-transform:uppercase;letter-spacing:.08em">Al Comune di domicilio</p>
+<p style="font:800 38px/1 T;text-transform:uppercase;margin-top:10px">Domanda di voto<br>fuori sede</p>
+${['Cognome e nome', 'Comune di iscrizione elettorale', 'Indirizzo del domicilio', 'Motivo: studio · lavoro · cure', 'Email o PEC'].map((l) => `<p style="font:600 19px C;color:#6b6770;margin-top:16px">${l}</p><div style="border-bottom:3px dotted #9a9aa2;height:22px"></div>`).join('')}
+<p style="font:600 19px C;color:#6b6770;margin-top:22px">Allegati: documento · tessera elettorale · prova</p>
+<div style="position:absolute;right:-30px;bottom:70px;transform:rotate(-12deg);border:7px solid #c8322a;color:#c8322a;border-radius:14px;padding:8px 18px;font:800 54px/1 T;text-transform:uppercase;background:rgba(251,250,246,.85)">Entro il 31/12</div></div>
+<div style="position:absolute;left:80px;top:700px;width:360px">
+<p style="font:600 36px/1.3 C;color:#e8e4dd">Vivi in un'altra regione per studio o lavoro?</p>
+<p style="font:800 50px/1 T;text-transform:uppercase;margin-top:22px;color:#ffd166">Prima manda la domanda al tuo Comune di domicilio.</p>
+<p style="font:600 28px/1.3 C;color:#a9a5ad;margin-top:26px">Il 31 dicembre è l'ultimo giorno per inviarla. Scorri: come si fa.</p></div>
+<p style="position:absolute;left:80px;width:340px;bottom:40px;font:600 20px C;color:#6b6770">Illustrazione: il modulo vero lo trovi sul sito del tuo Comune.</p></div>`,
 // 2 numeri di sabato
 `<div class="pg" style="background:#1c1b1f;color:#fff"><p class="k" style="color:#ff8f86">Sabato 12 dicembre</p><p class="h">Le piazze<br>si sono contate</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:60px">
@@ -48,14 +60,14 @@ ${[2, 3, 4, 5, 6, 7].map((i) => `<div style="display:flex;align-items:center;gap
 ${[['Al Comune dove vivi ora', 'Non a quello di residenza. Cerca "voto fuori sede" sul suo sito.'], ['Di persona o online', 'All\'ufficio elettorale, oppure via email o PEC.'], ['Allega 3 cose', 'Documento d\'identità, tessera elettorale e una prova: iscrizione all\'università, contratto o dichiarazione del datore di lavoro.'], ['Entro il 31 dicembre', 'L\'iscrizione vale un anno e non si rinnova da sola.'], ['Il giorno del voto', 'Al seggio porti documento, attestazione del Comune e tessera. Voti le liste del collegio dove vivi.']].map(([b, s], i) => `<div class="row"><div class="n">${i + 1}</div><div><b>${b}</b><span>${s}</span></div></div>`).join('')}</div>
 <p class="src">Fonti: Il Sole 24 Ore, Sky TG24, Comune di Padova, Infoimmigrazione (dicembre 2026).</p></div>`,
 // 7 chiusura
-`<div class="pg" style="background:#1c1b1f;color:#fff;padding-top:220px"><p style="font:800 120px/.88 T;text-transform:uppercase">Mandalo<br>a chi studia<br><span style="color:#ff5a4e">o lavora fuori.</span></p>
-<p class="tx" style="margin-top:34px;color:#e8e4dd">Diciassette giorni passano in fretta, tra le feste ancora di più.</p>
+`<div class="pg" style="background:#c8322a;color:#fff;padding-top:220px"><p style="font:800 120px/.88 T;text-transform:uppercase">Mandalo<br>a chi studia<br><span style="color:#1c1b1f">o lavora fuori.</span></p>
+<p class="tx" style="margin-top:34px;color:#ffe9e6">La domanda va mandata entro il 31 dicembre. Diciassette giorni passano in fretta, tra le feste ancora di più.</p>
 <div style="display:inline-flex;align-items:center;gap:22px;margin-top:50px;background:#fff;color:#1c1b1f;padding:20px 34px;border-radius:60px;font:800 50px T"><span style="background:#c8322a;color:#fff;border-radius:40px;padding:4px 22px;font-size:38px">+ Segui</span>@mappadellarivolta</div>
 <p style="font:600 30px C;margin-top:34px;color:#e8e4dd">♥ Gratis e senza pubblicità: se puoi, sostienila con un caffè.</p>
-<p class="src" style="color:#a9a5ad">Testo della legge: Normattiva, legge 9 ottobre 2026 n. 180. La mappa riporta informazioni pubbliche con la loro fonte.</p></div>`];
+<p class="src" style="color:#ffe1de">Testo della legge: Normattiva, legge 9 ottobre 2026 n. 180. La mappa riporta informazioni pubbliche con la loro fonte.</p></div>`];
 const b = await chromium.launch({ executablePath: CHROME }); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
 for (let i = 0; i < S.length; i++) { const lt = [2, 4, 5].includes(i);
-  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${S[i]}<div class="m" style="color:${lt ? '#1c1b1f' : '#fff'}"><i style="${i === 0 || i === 3 ? 'background:#fff' : ''}"></i>Mappa della Rivolta</div></body></html>`);
+  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${S[i]}<div class="m" style="color:${lt ? '#1c1b1f' : '#fff'}"><i style="${i === 6 || i === 3 ? 'background:#fff' : ''}"></i>Mappa della Rivolta</div></body></html>`);
   await p.evaluate(() => document.fonts.ready);
   const f = await p.evaluate(() => { const src = document.querySelector('.src'); const top = src ? src.getBoundingClientRect().top : 1300; return [top, Math.max(...[...document.querySelectorAll('.pg > *:not(.src), .row, .pg p:not(.src)')].map((e) => e.getBoundingClientRect().bottom))]; });
   if (f[1] > f[0] - 10) console.log('SOVRAPPOSTO', i + 1, f.map(Math.round));
