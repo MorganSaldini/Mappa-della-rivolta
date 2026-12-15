@@ -697,7 +697,7 @@
       "aggiornato_il": "2026-12-13T15:18:06",
       "gruppo": null,
       "sottotipo": null,
-      "ci_saro": null
+      "ci_saro": 1
     },
     {
       "id": "2026-12-19-brescia-corteo-01",
@@ -1393,5 +1393,5 @@
   "ultimo_aggiornamento": "2026-12-14T01:29:27",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-14T23:15:27Z"
+  "copia_del": "2026-12-15T16:58:39Z"
 }
