@@ -45,11 +45,17 @@ ${riga('16', 'mer', 'Bus · Genova, Firenze, Alessandria', 'AMT, Autolinee Tosca
 ${riga('17', 'gio', 'Appalti ferroviari · nazionale', 'Pulizie e servizi nelle stazioni e sui treni')}</div>
 <p style="font:600 28px/1.3 C;margin-top:20px;color:#3a383e">Orari e fasce garantite cambiano da azienda ad azienda: controlla prima di partire.</p>
 <p class="src">Fonti: schede della mappa, calendario scioperi del MIT.</p></div>`,
-`<div class="pg" style="background:#c8322a;color:#fff;padding-top:210px">${bg('aereo1.jpg', 'linear-gradient(180deg,#c8322af0 0%,#c8322ae0 62%,#c8322a99 85%,#c8322a77 100%)')}<p style="font:800 124px/.88 T;text-transform:uppercase">Manca la<br>tua piazza?</p>
-<p style="font:600 40px/1.35 C;margin-top:30px;color:#ffe9e6">Aggiungila su mappadellarivolta.org con il link alla locandina o al comunicato. Senza account. Link in bio.</p>
-<p style="font:800 62px/.95 T;text-transform:uppercase;margin-top:50px">Condividi con chi<br>scende in piazza.</p>
-<div style="display:inline-flex;align-items:center;gap:22px;margin-top:40px;background:#fff;color:#1c1b1f;padding:20px 34px;border-radius:60px;font:800 50px T"><span style="background:#c8322a;color:#fff;border-radius:40px;padding:4px 22px;font-size:38px">+ Segui</span>@mappadellarivolta</div>
-<p style="font:600 30px C;margin-top:30px">♥ Gratis e senza pubblicità: se puoi, sostienila con un caffè.</p>
+`<div class="pg" style="background:#c8322a;color:#fff;padding-top:190px">
+<svg class="bg" viewBox="0 0 1080 1350"><circle cx="860" cy="760" r="420" fill="#d8443b"/><circle cx="860" cy="760" r="300" fill="#e0544a" opacity=".6"/></svg>
+<p style="font:800 118px/.88 T;text-transform:uppercase">Manca la<br>tua piazza?</p>
+<div style="width:520px;margin-top:34px"><p style="font:600 38px/1.35 C;color:#ffe9e6">Aggiungila su mappadellarivolta.org con il link alla locandina o al comunicato. Senza account.</p>
+<p style="font:700 32px/1.3 C;margin-top:18px">Link in bio.</p>
+<p style="font:800 58px/.95 T;text-transform:uppercase;margin-top:44px">Condividi con chi scende in piazza.</p>
+<div style="display:inline-flex;align-items:center;gap:16px;margin-top:34px;background:#fff;color:#1c1b1f;padding:16px 26px;border-radius:60px;font:800 38px T"><span style="background:#c8322a;color:#fff;border-radius:40px;padding:4px 18px;font-size:30px">+ Segui</span>@mappadellarivolta</div>
+<p style="font:600 27px/1.35 C;margin-top:26px">♥ Gratis e senza pubblicità: se puoi, sostienila con un caffè.</p></div>
+<div style="position:absolute;right:56px;top:400px;width:404px;height:860px;border-radius:62px;background:#1c1b1f;padding:14px;box-shadow:0 40px 80px #0000004d;transform:rotate(4deg)">
+<div style="width:100%;height:100%;border-radius:50px;overflow:hidden;background:#1c1b1f;padding-top:50px"><img src="${img('sito-telefono.png').replace('jpeg','png')}" style="width:100%;display:block"></div>
+<div style="position:absolute;top:26px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#1c1b1f"></div></div>
 <p class="src" style="color:#ffe1de">La mappa riporta informazioni pubbliche con la loro fonte.</p></div>`];
 const b = await chromium.launch({ executablePath: CHROME }); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
 for (let i = 0; i < S.length; i++) { const lt = [1, 3].includes(i);
