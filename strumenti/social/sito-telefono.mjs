@@ -28,6 +28,8 @@ await p.evaluate((g) => { const m = window.__m; if (!m) return; const L = window
   L.geoJSON(g, { style: { color: '#c9c1b3', weight: 1, fillColor: '#f2efe9', fillOpacity: 1 }, interactive: false, pane: 'tilePane' }).addTo(m);
   document.getElementById('mappa').style.background = '#aad3df'; document.querySelectorAll('.leaflet-tile').forEach((t) => t.style.opacity = 0); document.querySelectorAll('.cc-banner,[id*=cookie]').forEach((e) => e.remove()); }, paesi);
 await p.waitForTimeout(800);
-await p.screenshot({ path: 'out/sito-telefono.png' });
+const [, , SEL, OUT] = process.argv;
+if (SEL) { await p.evaluate((s) => { const e = document.querySelector(s); window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 80); }, SEL); await p.waitForTimeout(600); }
+await p.screenshot({ path: OUT || 'out/sito-telefono.png' });
 const y = await p.evaluate(() => { const e = document.getElementById('mappa'); const r = e.getBoundingClientRect(); return [r.top + scrollY, r.height]; });
 console.log('mappa a', y); await b.close();
