@@ -30,16 +30,20 @@ const css = cssBase.replace('height:1920px', 'height:1350px') + `.m{top:70px}
 .box{border-radius:28px;padding:30px 36px;margin-top:22px}.box b{display:block;font:800 52px/1 T;text-transform:uppercase}.box span{display:block;font:600 30px/1.3 C;margin-top:8px}`;
 const riga = (g, w, b, s) => `<div class="r"><p class="d">${g}<small>${w}</small></p><div><b>${b}</b><span>${s}</span></div></div>`;
 const S = [
-`<div class="pg" style="background:#1c1b1f;color:#fff"><p class="k" style="color:#9fe0b5">Parti per le feste?</p>
-<p style="font:800 170px/.84 T;text-transform:uppercase;margin-top:14px">Da domani<br><span style="color:#9fe0b5">tregua.</span></p>
-<p style="font:600 42px/1.3 C;margin-top:34px;width:820px;color:#e8e4dd">Bus e metro da domani, treni e aerei da venerdì: niente scioperi dei trasporti fino al 7 gennaio. Sulla mappa si vede.</p>
-<div style="position:absolute;left:80px;bottom:150px">${tl(920, 300, true)}</div>
-<p style="position:absolute;left:80px;bottom:60px;font:700 32px T;letter-spacing:.1em;text-transform:uppercase;color:#9fe0b5">Scorri →</p></div>`,
+`<div class="pg" style="background:#1c1b1f;color:#fff"><p class="k" style="color:#ff8f86">Tornare a casa per le feste</p>
+<p style="font:800 300px/.8 T;margin-top:20px;color:#ff5a4e">+48%</p>
+<p style="font:600 40px/1.3 C;margin-top:26px;width:900px;color:#e8e4dd">In media quanto costano in più i voli nazionali per Natale, secondo Federconsumatori.</p>
+<div style="position:absolute;left:80px;right:80px;top:700px;display:flex;gap:30px;align-items:center">
+<div style="flex:1;background:#f6f3ee;color:#1c1b1f;border-radius:18px;padding:26px 30px;transform:rotate(-2deg);border-left:14px dashed #1c1b1f"><p style="font:700 26px T;letter-spacing:.1em;text-transform:uppercase;color:#6b6770">Milano → Sud · A/R · parti il 16/12</p><p style="font:800 100px/1 T;margin-top:8px">144 €</p></div>
+<p style="font:800 80px T;color:#ff5a4e">→</p>
+<div style="flex:1;background:#ff5a4e;color:#fff;border-radius:18px;padding:26px 30px;transform:rotate(2deg);border-left:14px dashed #1c1b1f"><p style="font:700 26px T;letter-spacing:.1em;text-transform:uppercase;color:#ffe1de">Stessa tratta · parti il 23/12</p><p style="font:800 100px/1 T;margin-top:8px">282 €</p></div></div>
+<p style="position:absolute;left:80px;top:940px;font:600 24px C;color:#a8a3ad">Medie Facile.it e Consumerismo, rientro il 6 gennaio.</p>
+<div style="position:absolute;left:80px;right:80px;bottom:120px;background:#9fe0b5;color:#1c1b1f;border-radius:24px;padding:30px 36px"><p style="font:800 64px/.95 T;text-transform:uppercase">E da domani scatta la tregua.</p><p style="font:600 32px/1.3 C;margin-top:10px">Niente scioperi dei trasporti fino al 7 gennaio. Scorri →</p></div></div>`,
 `<div class="pg" style="background:#f6f3ee;color:#1c1b1f"><p class="k" style="color:#2e8b57">Cos'è</p><p class="h">La tregua<br>di Natale</p>
 <p class="t">Nei giorni di viaggio più intenso la legge sugli scioperi nei servizi pubblici essenziali vieta di scioperare nei trasporti. Si chiama "franchigia".</p>
 <div class="box" style="background:#fff"><b>Bus, metro, tram, taxi</b><span>Niente scioperi dal 17 dicembre al 7 gennaio</span></div>
 <div class="box" style="background:#fff"><b>Treni e aerei</b><span>Niente scioperi dal 18 dicembre al 7 gennaio</span></div>
-<p class="t" style="font-size:32px;color:#3a383e">Oggi e domani invece ci sono ancora scioperi: controlla prima di partire.</p>${ico(BUS,"left:60px;bottom:40px;width:300px;height:300px;color:#2e8b57;opacity:.22")}${ico(TRENO,"left:390px;bottom:40px;width:300px;height:300px;color:#2e8b57;opacity:.22")}${ico(AEREO,"left:720px;bottom:40px;width:300px;height:300px;color:#2e8b57;opacity:.22")}</div>`,
+<p class="t" style="font-size:32px;color:#3a383e">Oggi e domani invece ci sono ancora scioperi: controlla prima di partire.</p><div style="position:absolute;left:80px;bottom:36px"><p style="font:700 24px T;letter-spacing:.1em;text-transform:uppercase;color:#6b6770;margin-bottom:14px">Scioperi dei trasporti sulla mappa, giorno per giorno</p>${tl(920, 190, false)}</div></div>`,
 `<div class="pg" style="background:#2c5eb0;color:#fff"><div style="position:absolute;inset:0;background:url(${img('s-strada1.jpg')}) center/cover"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,#2c5eb0f4 0%,#2c5eb0e6 58%,#2c5eb088 80%,#2c5eb055 100%)"></div><p class="k" style="position:relative;color:#cfe0ff">Attenzione</p><p class="h" style="position:relative">Non vale<br>per tutti</p>
 <p class="t" style="position:relative">La tregua riguarda i trasporti. Gli altri settori possono scioperare anche sotto le feste. Sulla mappa ci sono già:</p><div style="position:relative;margin-top:20px">
 ${riga('18', 'ven', 'Scuola · nazionale', 'Sciopero del personale scolastico')}
