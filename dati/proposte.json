@@ -1,324 +1,6 @@
 [
   {
     "tipo": "sciopero_categoria",
-    "titolo": "Sciopero dell'igiene ambientale ad Andria",
-    "data": "2026-12-14",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Andria",
-    "provincia": "BT",
-    "regione": "Puglia",
-    "luogo": null,
-    "lat": 41.227,
-    "lng": 16.2955,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero nei servizi rifiuti (Gial Plast, Impregico, Si Eco); orari non indicati."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del trasporto merci in Sardegna",
-    "data": "2026-12-14",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Cagliari",
-    "provincia": "CA",
-    "regione": "Sardegna",
-    "luogo": null,
-    "lat": 39.2238,
-    "lng": 9.1217,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://scioperiitalia.it/notizie",
-    "note": "Sciopero regionale trasporto merci 14-15 dicembre; sigle e orari non comunicati. Posizione: capoluogo."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del personale Autolinee Romano a Crotone",
-    "data": "2026-12-14",
-    "ora_inizio": "10:59",
-    "ora_fine": "14:59",
-    "comune": "Crotone",
-    "provincia": "KR",
-    "regione": "Calabria",
-    "luogo": "",
-    "lat": 39.0808,
-    "lng": 17.127,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "FILT-CGIL",
-      "UILT-UIL",
-      "FAISA-CISAL",
-      "UGL-FNA"
-    ],
-    "fonte": "https://scioperiitalia.it/calendario/2026-12",
-    "note": "4 ore, trasporto pubblico locale: personale Autolinee Romano Regionali e Fratelli Romano (dati MIT)"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero della cooperativa sociale Proges a Firenze",
-    "data": "2026-12-14",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Firenze",
-    "provincia": "FI",
-    "regione": "Toscana",
-    "luogo": null,
-    "lat": 43.7696,
-    "lng": 11.2558,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero locale settore socio-sanitario; orari non indicati."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero Aviation Services negli aeroporti di Fiumicino e Ciampino",
-    "data": "2026-12-14",
-    "ora_inizio": "00:00",
-    "ora_fine": "23:59",
-    "comune": "Fiumicino",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Aeroporto di Roma Fiumicino",
-    "lat": 41.8003,
-    "lng": 12.2389,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "FAST-CONFSAL"
-    ],
-    "fonte": "https://mit.gov.it/node/124",
-    "note": "24 ore, trasporto aereo; anche aeroporto di Ciampino | Unito: ADR Security Fiumicino e Ciampino 10-18 (money.it 25/11) Anche ADR Security a Fiumicino."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero vigilanza Scurpol all'aeroporto di Pisa",
-    "data": "2026-12-14",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Pisa",
-    "provincia": "PI",
-    "regione": "Toscana",
-    "luogo": "Aeroporto Galileo Galilei",
-    "lat": 43.6839,
-    "lng": 10.3927,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero locale nel settore aeroportuale; orari non indicati."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero bus Fasa a Rende",
-    "data": "2026-12-14",
-    "ora_inizio": "10:59",
-    "ora_fine": "14:59",
-    "comune": "Rende",
-    "provincia": "CS",
-    "regione": "Calabria",
-    "luogo": "Rende centro",
-    "lat": 39.3313,
-    "lng": 16.183,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://www.money.it/scioperi-dicembre-2026-il-calendario-di-treni-aerei-e-metro-il-4-dicembre-si-ferma-tutto",
-    "note": "Bus Autolinee Romano e Fasa, 4 ore 10:59-14:59 (scioperiitalia.it). Sigle non indicate"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero Italgas Reti a Torino",
-    "data": "2026-12-14",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Torino",
-    "provincia": "TO",
-    "regione": "Piemonte",
-    "luogo": null,
-    "lat": 45.0703,
-    "lng": 7.6869,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero locale settore energia/gas; orari non indicati."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero ENAV all'aeroporto di Bologna",
-    "data": "2026-12-15",
-    "ora_inizio": "00:00",
-    "ora_fine": "23:59",
-    "comune": "Bologna",
-    "provincia": "BO",
-    "regione": "Emilia-Romagna",
-    "luogo": "Aeroporto di Bologna",
-    "lat": 44.5354,
-    "lng": 11.2887,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "UILT-UIL"
-    ],
-    "fonte": "https://mit.gov.it/node/124",
-    "note": "24 ore, trasporto aereo Anche personale tecnico-amm. Università di Bologna 8:30-10:30. | qualitytravel.it (10/12) dà ENAV revocato: verificare."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del personale AMC di Casale Monferrato",
-    "data": "2026-12-15",
-    "ora_inizio": "09:00",
-    "ora_fine": "11:30",
-    "comune": "Casale Monferrato",
-    "provincia": "AL",
-    "regione": "Piemonte",
-    "luogo": "",
-    "lat": 45.1335,
-    "lng": 8.4527,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "FILT-CGIL Alessandria"
-    ],
-    "fonte": "https://radiogold.it/news-alessandria/cronaca/451919-sciopero-amc-casale-monferrato-15-dicembre-2026-autobus-orari/",
-    "note": "4 ore bus urbani: autisti 9-11:30, impianti fissi 8:30-12:30; garantite 6-9 e 11:30-14:30 e trasporto scolastico"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del personale CSP a Civitavecchia",
-    "data": "2026-12-15",
-    "ora_inizio": "08:30",
-    "ora_fine": "12:30",
-    "comune": "Civitavecchia",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": null,
-    "lat": 42.0936,
-    "lng": 11.7967,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "USB Lavoro Privato",
-      "FILT-CGIL",
-      "FIT-CISL",
-      "UILT-UIL"
-    ],
-    "fonte": "https://www.napolike.it/scioperi-trasporti-dicembre-2026",
-    "note": "4 ore, personale della società CSP; settore non specificato dalla fonte. Posizione indicativa (centro città)."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del trasporto merci a Firenze",
-    "data": "2026-12-15",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Firenze",
-    "provincia": "FI",
-    "regione": "Toscana",
-    "luogo": null,
-    "lat": 43.7696,
-    "lng": 11.2558,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero di 24 ore di aziende di trasporto merci su gomma tra Firenze e Livorno.",
-    "gruppo": "merci-toscana-2026-12-15"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero bus Minerva Bus a Fiumicino",
-    "data": "2026-12-15",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Fiumicino",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": null,
-    "lat": 41.771,
-    "lng": 12.227,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero locale trasporto pubblico; orari non indicati."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio dei lavoratori Arpal davanti al Consiglio regionale",
-    "data": "2026-12-15",
-    "ora_inizio": "09:30",
-    "ora_fine": null,
-    "comune": "Genova",
-    "provincia": "GE",
-    "regione": "Liguria",
-    "luogo": "Sede del Consiglio regionale della Liguria, via Fieschi",
-    "lat": 44.4047,
-    "lng": 8.9369,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "RSU Arpal",
-      "FP CGIL Liguria",
-      "UIL FPL Liguria",
-      "ANAAO",
-      "SGC"
-    ],
-    "fonte": "https://www.savonanews.it/2026/12/11/leggi-notizia/argomenti/attualit/articolo/arpal-protesta-per-il-finanziamento-in-ritardo-presidio-dei-lavoratori-in-regione.html",
-    "note": "Protesta per il mancato finanziamento completo di Arpal dal fondo sanitario regionale."
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del trasporto merci a Livorno",
-    "data": "2026-12-15",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Livorno",
-    "provincia": "LI",
-    "regione": "Toscana",
-    "luogo": null,
-    "lat": 43.5485,
-    "lng": 10.3106,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
-    "note": "Sciopero di 24 ore di aziende di trasporto merci su gomma tra Firenze e Livorno.",
-    "gruppo": "merci-toscana-2026-12-15"
-  },
-  {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero MNS Trasporti alla sede GLS di Pratosardo",
-    "data": "2026-12-15",
-    "ora_inizio": null,
-    "ora_fine": null,
-    "comune": "Nuoro",
-    "provincia": "NU",
-    "regione": "Sardegna",
-    "luogo": "Zona industriale di Pratosardo",
-    "lat": 40.327,
-    "lng": 9.381,
-    "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://www.napolike.it/scioperi-trasporti-dicembre-2026",
-    "note": "Trasporto merci, ambito locale; orari e sigle non indicati dalla fonte. Posizione indicativa."
-  },
-  {
-    "ora_inizio": null,
-    "ora_fine": null,
-    "luogo": "Roma centro",
-    "posizione_approssimativa": true,
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del trasporto pubblico locale a Roma",
-    "data": "2026-12-15",
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "lat": 41.9028,
-    "lng": 12.4964,
-    "organizzatori": [
-      "USB Lavoro Privato",
-      "FILT-CGIL",
-      "FIT-CISL",
-      "UILT-UIL"
-    ],
-    "fonte": "https://scioperiitalia.it/notizie",
-    "note": "Trasporto pubblico locale Roma, orari non indicati. Sciopero taxi nazionale del 15/12 REVOCATO il 4/12 (adnkronos.com)."
-  },
-  {
-    "tipo": "sciopero_categoria",
     "titolo": "Sciopero del trasporto pubblico ad Alessandria",
     "data": "2026-12-16",
     "ora_inizio": null,
@@ -417,12 +99,12 @@
     "note": "4 ore, personale di macchina e di bordo FS Sud Est, bacino di Lecce. Posizione indicativa."
   },
   {
-    "ora_inizio": "11:00",
-    "ora_fine": "15:00",
+    "ora_inizio": null,
+    "ora_fine": null,
     "luogo": "",
     "posizione_approssimativa": true,
     "tipo": "sciopero_categoria",
-    "titolo": "Sciopero del trasporto pubblico a Napoli (ANM, Air Campania, EAV)",
+    "titolo": "Sciopero del trasporto pubblico a Napoli (Air Campania, EAV)",
     "data": "2026-12-16",
     "comune": "Napoli",
     "provincia": "NA",
@@ -437,8 +119,50 @@
       "FAISA-CISAL",
       "ORSA Autoferro TPL"
     ],
-    "fonte": "https://scioperiitalia.it/prossimi-scioperi",
-    "note": "ANM 4 ore 11-15 (revoca data da money.it, da verificare); Air Campania 24 ore; EAV (ORSA, scioperiitalia.it). Posizione indicativa."
+    "fonte": "https://www.virgilio.it/notizie/scioperi-settimana-dal-14-al-20-dicembre-2026-le-citta-coinvolte-stop-aerei-scuola-treni-e-sanita-1802345",
+    "note": "Air Campania intera giornata con fasce di garanzia; EAV (ORSA) 19:45-23:45. Sciopero ANM 11-15 revocato secondo il calendario cgil.it."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sit-in e assemblea dei lavoratori AMAP",
+    "data": "2026-12-16",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Palermo",
+    "provincia": "PA",
+    "regione": "Sicilia",
+    "luogo": "Sede AMAP",
+    "lat": 38.1157,
+    "lng": 13.3615,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filctem CGIL",
+      "Femca CISL",
+      "Uiltec UIL"
+    ],
+    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-14-20-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-l6cusj39",
+    "note": "Servizi idrici; orario non indicato dalla fonte. Posizione indicativa."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio della formazione professionale per il rinnovo del contratto",
+    "data": "2026-12-16",
+    "ora_inizio": "10:30",
+    "ora_fine": "13:30",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Piazza Capranica",
+    "lat": 41.9002,
+    "lng": 12.4776,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "FLC CGIL",
+      "CISL Scuola",
+      "UIL Scuola RUA"
+    ],
+    "fonte": "https://www.ascuolaoggi.com/post/formazione-professionale-sindacati-in-presidio-il-16-dicembre-a-roma-per-il-rinnovo-del-contratto",
+    "note": "Presidio vicino a Montecitorio per rinnovo del contratto e risorse alla formazione professionale."
   },
   {
     "tipo": "sciopero_categoria",
@@ -464,27 +188,6 @@
   },
   {
     "tipo": "presidio",
-    "titolo": "Presidio della formazione professionale per il rinnovo del contratto",
-    "data": "2026-12-16",
-    "ora_inizio": "10:30",
-    "ora_fine": "13:30",
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Piazza Capranica",
-    "lat": 41.9002,
-    "lng": 12.4776,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "FLC CGIL",
-      "CISL Scuola",
-      "UIL Scuola RUA"
-    ],
-    "fonte": "https://www.ascuolaoggi.com/post/formazione-professionale-sindacati-in-presidio-il-16-dicembre-a-roma-per-il-rinnovo-del-contratto",
-    "note": "Presidio vicino a Montecitorio per rinnovo del contratto e risorse alla formazione professionale."
-  },
-  {
-    "tipo": "presidio",
     "titolo": "Sciopero dei dipendenti comunali e presidio davanti al Municipio",
     "data": "2026-12-16",
     "ora_inizio": "12:00",
@@ -504,21 +207,65 @@
     "note": "Sciopero di 2 ore dei dipendenti del Comune di Vasto con presidio; coordinate indicative della piazza."
   },
   {
-    "tipo": "sciopero_categoria",
-    "titolo": "Sciopero nazionale degli appalti ferroviari",
+    "tipo": "corteo",
+    "titolo": "Fiaccolata per la pace in centro a Empoli",
     "data": "2026-12-17",
-    "ora_inizio": null,
+    "ora_inizio": "17:45",
     "ora_fine": null,
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Roma centro",
-    "lat": 41.8931,
-    "lng": 12.4828,
+    "comune": "Empoli",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Piazza della Vittoria",
+    "lat": 43.7192,
+    "lng": 10.9477,
     "posizione_approssimativa": true,
-    "organizzatori": [],
-    "fonte": "https://www.money.it/scioperi-dicembre-2026-il-calendario-di-treni-aerei-e-metro-il-4-dicembre-si-ferma-tutto",
-    "note": "Nazionale; orari e sigle non indicati dalla fonte"
+    "organizzatori": [
+      "Empoli per la Pace"
+    ],
+    "fonte": "https://www.clebs.it/empoli-per-la-pace-il-17-dicembre-una-fiaccolata-in-centro-anon-vogliamo-rassegnarci-alla-.htm",
+    "note": "Ritrovo alla Tenda della Pace; alle 19 presidio con interventi, musica e letture."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio sulla vertenza casa davanti alla sede ACER",
+    "data": "2026-12-17",
+    "ora_inizio": "10:00",
+    "ora_fine": null,
+    "comune": "Ferrara",
+    "provincia": "FE",
+    "regione": "Emilia-Romagna",
+    "luogo": "Sede ACER, corso Vittorio Veneto 7",
+    "lat": 44.833,
+    "lng": 11.613,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "SUNIA",
+      "CGIL Ferrara"
+    ],
+    "fonte": "https://www.cgilfe.it/vertenza-casa-a-ferrara-presidio-davanti-sede-acer-il-17-dicembre/",
+    "note": "Alloggi pubblici e graduatorie ERP; presenti anche associazioni studentesche."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidi al Tribunale e all'Ufficio scolastico regionale",
+    "data": "2026-12-17",
+    "ora_inizio": "09:30",
+    "ora_fine": null,
+    "comune": "Firenze",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Palazzo di Giustizia, viale Guidoni",
+    "lat": 43.7945,
+    "lng": 11.223,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "CUB",
+      "Confederazione Cobas",
+      "FLC CGIL",
+      "Gilda Unams"
+    ],
+    "fonte": "https://www.gonews.it/2026/12/15/strage-via-mariti-presidio-tribunale-firenze/",
+    "note": "9:30 Tribunale, udienza sul crollo di via Mariti (CUB, Cobas). 10:30 via Mannelli 113, CPIA 2 (FLC, Gilda; fonte ilmiogiornale.org)."
   },
   {
     "tipo": "presidio",
@@ -537,28 +284,162 @@
       "FLC CGIL"
     ],
     "fonte": "https://orizzonteinsegnanti.it/flc-cgil-indice-presidio-a-roma-per-salari-e-precariato/",
-    "note": "Presidio nazionale del settore conoscenza su salari e precariato."
+    "note": "Presidio nazionale del settore conoscenza. Lo stesso giorno presidio CGIL sulla manovra in piazza Montecitorio, 10-17 (cgil.it)."
   },
   {
     "tipo": "sciopero_categoria",
-    "titolo": "Sciopero nazionale del personale Ales nei musei",
+    "titolo": "Sciopero nazionale degli appalti ferroviari",
+    "data": "2026-12-17",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://www.money.it/scioperi-dicembre-2026-il-calendario-di-treni-aerei-e-metro-il-4-dicembre-si-ferma-tutto",
+    "note": "Pulizie e servizi GAM e PS Servizi, mezzo turno. Fonti discordi: revocato per sbircialanotizia.it (12/12), confermato per milanoweekend.it (14/12). Da verificare."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio dei lavoratori delle Fonderie Pisano",
+    "data": "2026-12-17",
+    "ora_inizio": "09:30",
+    "ora_fine": null,
+    "comune": "Salerno",
+    "provincia": "SA",
+    "regione": "Campania",
+    "luogo": "Uffici della Regione Campania, via Generale Clark",
+    "lat": 40.66,
+    "lng": 14.788,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Fiom CGIL Salerno"
+    ],
+    "fonte": "https://www.salernonotizie.it/2026/12/15/fonderie-pisano-fiom-annuncia-un-presidio-il-17-dicembre-davanti-agli-uffici-regionali-di-salerno/",
+    "note": "Garanzie occupazionali: la cassa integrazione scade il 31/12."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio dei lavoratori della cooperativa Altamarea",
+    "data": "2026-12-17",
+    "ora_inizio": "12:00",
+    "ora_fine": "15:00",
+    "comune": "Vinci",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Piazza Guidi 1, davanti a Casa Magdala",
+    "lat": 43.7873,
+    "lng": 10.9262,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FP CGIL",
+      "CISL FP",
+      "UILTuCS"
+    ],
+    "fonte": "https://cgiltoscana.it/2026/12/15/servizi-salute-mentale-stato-di-agitazione-in-altamarea-empolese-bargino-e-livorno-presidio-a-vinci-fi/",
+    "note": "Servizi di salute mentale: stato di agitazione per il pagamento delle tredicesime."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero di scuola e università in Molise",
     "data": "2026-12-18",
     "ora_inizio": null,
     "ora_fine": null,
-    "comune": "Firenze",
-    "provincia": "FI",
-    "regione": "Toscana",
-    "luogo": "Firenze centro",
-    "lat": 43.7696,
-    "lng": 11.2558,
+    "comune": "Campobasso",
+    "provincia": "CB",
+    "regione": "Molise",
+    "luogo": null,
+    "lat": 41.5603,
+    "lng": 14.6627,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "USB Pubblico Impiego"
+    ],
+    "fonte": "https://www.sindacato.it/scioperi/2026-12",
+    "note": "Sciopero regionale, intera giornata. Posizione: capoluogo."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Assemblea e presidio al polo logistico Tigros",
+    "data": "2026-12-18",
+    "ora_inizio": "09:00",
+    "ora_fine": "12:00",
+    "comune": "Cassano Magnago",
+    "provincia": "VA",
+    "regione": "Lombardia",
+    "luogo": "Piattaforma Tigros, via Bonicalza 174",
+    "lat": 45.674,
+    "lng": 8.826,
     "posizione_approssimativa": true,
     "organizzatori": [
       "Filcams CGIL",
-      "Fisascat CISL",
-      "UILTuCS"
+      "Filt CGIL",
+      "Uiltrasporti"
     ],
-    "fonte": "https://cgilfirenze.it/2026/12/ales-lavoratori-a-rischio-assemblee-presidio-a-firenze-18-dicembre-sciopero/",
-    "note": "Sciopero nazionale per l'intero turno su tutte le commesse Ales; in Toscana 353 addetti (307 a Firenze). Nessun presidio indicato."
+    "fonte": "https://www.varese7press.it/2026/12/15/cassano-magnago-stato-di-agitazione-al-polo-logistico-tigros-assemblea-e-presidio-il-18-dicembre/",
+    "note": "Lavoratori delle aziende in appalto: richiesta del buono pasto. Nello spiazzo davanti all'ingresso."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero alla Chiapparoli Logistica di Livraga",
+    "data": "2026-12-18",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Livraga",
+    "provincia": "LO",
+    "regione": "Lombardia",
+    "luogo": null,
+    "lat": 45.1922,
+    "lng": 9.546,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FIT-CISL"
+    ],
+    "fonte": "https://www.sindacato.it/scioperi/2026-12",
+    "note": "Logistica farmaceutica: Livraga 1 e 2 8:30-16:30; Livraga 3 su tre turni (7-15, 8:30-16:30, 10:30-18:30)."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio delle lavoratrici somministrate L'Oréal",
+    "data": "2026-12-18",
+    "ora_inizio": "10:00",
+    "ora_fine": "11:00",
+    "comune": "Milano",
+    "provincia": "MI",
+    "regione": "Lombardia",
+    "luogo": "Piazza Fernanda Pivano 1",
+    "lat": 45.4642,
+    "lng": 9.19,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Nidil CGIL Milano",
+      "Filctem CGIL"
+    ],
+    "fonte": "https://www.imprese-lavoro.com/2026/12/14/loreal-nidil-cgil-milano-venerdi-18-dicembre-sciopero-e-flash-mob/",
+    "note": "Sciopero con flash mob per 14 contratti in scadenza. Coordinate del centro città: posizione da precisare."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Presidio CGIL sulla legge di bilancio",
+    "data": "2026-12-18",
+    "ora_inizio": "10:00",
+    "ora_fine": "17:00",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Piazza Montecitorio",
+    "lat": 41.901,
+    "lng": 12.4787,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "CGIL"
+    ],
+    "fonte": "https://www.cgil.it/strumenti/scioperi-e-vertenze/calendario-scioperi-14-20-dicembre-2026-vertenze-mobilitazioni-e-iniziative-cgil-l6cusj39",
+    "note": "Secondo giorno del presidio del 17 e 18 dicembre durante la discussione della manovra."
   },
   {
     "tipo": "sciopero_categoria",
@@ -567,13 +448,10 @@
     "ora_inizio": null,
     "organizzatori": [
       "La Voce dei Giusti",
-      "USB Lavoro Privato",
-      "Filcams CGIL",
-      "Fisascat CISL",
-      "Uiltucs"
+      "USB Lavoro Privato"
     ],
     "fonte": "https://orizzonteinsegnanti.it/sciopero-scuola-proclamato-per-il-18-dicembre-2026/",
-    "note": "Scuola intera giornata; USB autotrasporto 24 ore; appalti Ministero Cultura Roma un turno (Filcams, Fisascat, Uiltucs - lacapitalenews.it)",
+    "note": "Scuola intera giornata; autotrasporto merci 24 ore (USB). Lo sciopero Ales nei musei dello stesso giorno è stato revocato.",
     "ora_fine": null,
     "comune": "Roma",
     "provincia": "RM",
@@ -605,6 +483,28 @@
   },
   {
     "tipo": "corteo",
+    "titolo": "Corteo dei medici di medicina generale della Puglia",
+    "data": "2026-12-19",
+    "ora_inizio": "10:00",
+    "ora_fine": null,
+    "comune": "Bari",
+    "provincia": "BA",
+    "regione": "Puglia",
+    "luogo": "Lungomare, zona Pane e Pomodoro",
+    "lat": 41.1163,
+    "lng": 16.8935,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FIMMG",
+      "SNAMI",
+      "SMI Puglia",
+      "FMT"
+    ],
+    "fonte": "https://ledicola.it/bari/sanita-la-medicina-generale-in-piazza-il-19-dicembre-a-bari/",
+    "note": "Da Pane e Pomodoro lungo il lungomare Nazario Sauro fino a piazza Libertà."
+  },
+  {
+    "tipo": "corteo",
     "titolo": "Corteo cittadino sul diritto all'abitare e il caro affitti",
     "data": "2026-12-19",
     "ora_inizio": null,
@@ -621,6 +521,68 @@
     ],
     "fonte": "https://www.cpafisud.org/appuntamenti-definitivi-di-lotta-e-solidarieta/",
     "note": "Fonte di un centro sociale; partenza e orario non indicati. Verificare percorso e agibilità di piazza Signoria."
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Corteo contro la violenza di genere a Morbegno",
+    "data": "2026-12-19",
+    "ora_inizio": "14:00",
+    "ora_fine": null,
+    "comune": "Morbegno",
+    "provincia": "SO",
+    "regione": "Lombardia",
+    "luogo": "Arengario",
+    "lat": 46.1365,
+    "lng": 9.568,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Cooperativa Grandangolo",
+      "Lokalino",
+      "Teddy"
+    ],
+    "fonte": "https://www.laprovinciaunicatv.it/stories/sondrio/morbegno-e-bassa-valle/morbegno-il-19-dicembre-in-corteo-contro-la-violenza-di-genere-o_4016014_11/",
+    "note": "Partenza alle 14:30, arrivo in piazza Sant'Antonio. Aderiscono CGIL, ANPI e ACLI."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero delle pulizie ai musei nazionali del Vomero",
+    "data": "2026-12-19",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Napoli",
+    "provincia": "NA",
+    "regione": "Campania",
+    "luogo": "Vomero",
+    "lat": 40.843,
+    "lng": 14.239,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "SGB"
+    ],
+    "fonte": "https://www.sindacato.it/scioperi/2026-12",
+    "note": "Personale Clean Service, intera giornata."
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Corteo per il punto nascita di Campostaggia",
+    "data": "2026-12-19",
+    "ora_inizio": "11:00",
+    "ora_fine": null,
+    "comune": "Poggibonsi",
+    "provincia": "SI",
+    "regione": "Toscana",
+    "luogo": "Piazza Nagy",
+    "lat": 43.469,
+    "lng": 11.148,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "I Melagrani",
+      "Città Amica",
+      "Donne Insieme Valdelsa",
+      "Libere di Decidere"
+    ],
+    "fonte": "https://sienanews.it/salute/campostaggia-manifestazione-punto-nascita-19-dicembre-poggibonsi/",
+    "note": "Contro la chiusura del punto nascita; aderisce il Comitato per la sanità pubblica."
   },
   {
     "tipo": "sciopero_categoria",
@@ -644,6 +606,28 @@
     "note": "Nazionale: 10-14 per il personale turnista, intera giornata per gli altri. Nessun presidio indicato; posizione a Roma centro. Adesione anche a Firenze."
   },
   {
+    "tipo": "presidio",
+    "titolo": "Manifestazione civica \"Democrazia è partecipazione\"",
+    "data": "2026-12-20",
+    "ora_inizio": "16:00",
+    "ora_fine": null,
+    "comune": "Empoli",
+    "provincia": "FI",
+    "regione": "Toscana",
+    "luogo": "Ingresso della Biblioteca comunale",
+    "lat": 43.7185,
+    "lng": 10.9465,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Assemblea Permanente No Keu",
+      "Trasparenza per Empoli",
+      "Stop5G",
+      "Stadio sì ma non così"
+    ],
+    "fonte": "https://www.gonews.it/2026/12/11/manifestazione-comitati-empolesi-20-dicembre/",
+    "note": "Comitati cittadini sulla partecipazione alle scelte del Comune; microfono aperto."
+  },
+  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero Poste Italiane in Emilia-Romagna",
     "data": "2026-12-21",
@@ -659,6 +643,66 @@
     "organizzatori": [],
     "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
     "note": "Sciopero regionale limitato a straordinari, trasferte e reperibilità. Posizione: capoluogo."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero al Policlinico Gemelli",
+    "data": "2026-12-21",
+    "ora_inizio": "00:00",
+    "ora_fine": "23:59",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Policlinico Gemelli",
+    "lat": 41.9311,
+    "lng": 12.4286,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "COINA"
+    ],
+    "fonte": "https://www.vipiu.it/leggi/sciopero-al-gemelli-21-dicembre-coina/",
+    "note": "24 ore, personale non dirigente."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero della polizia locale di Sorrento",
+    "data": "2026-12-22",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Sorrento",
+    "provincia": "NA",
+    "regione": "Campania",
+    "luogo": null,
+    "lat": 40.6263,
+    "lng": 14.3758,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FP CGIL",
+      "CSA"
+    ],
+    "fonte": "https://www.metropolisweb.it/2026/12/15/sorrento-vigili-senza-stipendio-proclamato-lo-sciopero-il-22-dicembre/",
+    "note": "Intera giornata, servizi essenziali garantiti. Motivo: ritardi nel salario accessorio."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale dei supermercati GS (ex Carrefour)",
+    "data": "2026-12-23",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filcams CGIL",
+      "Fisascat CISL",
+      "UILTuCS"
+    ],
+    "fonte": "https://www.ildiariodellavoro.it/gs-ex-carrefour-sindacati-sciopero-nazionale-il-23-dicembre/",
+    "note": "Nazionale, intero turno. Nessun presidio indicato: posizione a Roma centro."
   },
   {
     "tipo": "sciopero_categoria",
@@ -721,6 +765,27 @@
     "fonte": "https://www.lametino.it/ultimora/la-festa-non-si-vende-annunciato-sciopero-nel-commercio-in-calabria.html",
     "note": "Sciopero regionale commercio e grande distribuzione, intero turno. Posizione: capoluogo.",
     "gruppo": "commercio-calabria-festivi"
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Marcia per la pace a Treviglio",
+    "data": "2027-01-01",
+    "ora_inizio": "15:15",
+    "ora_fine": "18:15",
+    "comune": "Treviglio",
+    "provincia": "BG",
+    "regione": "Lombardia",
+    "luogo": "Locanda del Samaritano, via del Maglio 7",
+    "lat": 45.521,
+    "lng": 9.593,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Caritas",
+      "Azione Cattolica",
+      "Padri Bianchi"
+    ],
+    "fonte": "https://oazis.app/en/event/marcia-per-la-pace-treviglio-2027-01-01",
+    "note": "Evento ripreso dall'agenda de L'Eco di Bergamo; percorso non indicato."
   },
   {
     "tipo": "sciopero_categoria",
@@ -1004,6 +1069,26 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale ferroviario e del trasporto pubblico locale",
+    "data": "2027-01-19",
+    "ora_inizio": "21:00",
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "CUB Trasporti",
+      "SGB Ferrovie"
+    ],
+    "fonte": "https://scioperiitalia.it/notizie/2026-12-14-sciopero-plurisettoriale-8687",
+    "note": "Ferrovie dalle 21 del 19/1 alle 20:59 del 20/1; TPL tutto il 20/1. Stesse sigle anche il 21-22/1: verificare se l'uno sostituisce l'altro."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero FS Security in Liguria",
     "data": "2027-01-20",
     "ora_inizio": "09:01",
@@ -1048,6 +1133,25 @@
   },
   {
     "tipo": "sciopero_categoria",
+    "titolo": "Sciopero RFI in Veneto",
+    "data": "2027-01-22",
+    "ora_inizio": "09:01",
+    "ora_fine": "17:00",
+    "comune": "Venezia",
+    "provincia": "VE",
+    "regione": "Veneto",
+    "luogo": null,
+    "lat": 45.4408,
+    "lng": 12.3155,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FIT-CISL"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-01",
+    "note": "Sciopero regionale, circolazione e uffici RFI. Posizione: capoluogo."
+  },
+  {
+    "tipo": "sciopero_categoria",
     "titolo": "Sciopero Trenitalia in Sicilia",
     "data": "2027-01-29",
     "ora_inizio": "09:01",
@@ -1066,5 +1170,122 @@
     ],
     "fonte": "https://gasbu.app/it/scioperi/2027-01",
     "note": "Sciopero regionale ferroviario. Posizione: capoluogo."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale del personale ferroviario",
+    "data": "2027-02-01",
+    "ora_inizio": "09:00",
+    "ora_fine": "17:00",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "USB Lavoro Privato"
+    ],
+    "fonte": "https://scioperiitalia.it/sciopero/2027-02-01-plurisettoriale-personale-aziende-attivita-ferroviarie-8653",
+    "note": "Nazionale, 8 ore. Trasporto pubblico locale e marittimo il 2/2, aereo il 3/2."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale del trasporto pubblico locale e marittimo",
+    "data": "2027-02-02",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "USB Lavoro Privato"
+    ],
+    "fonte": "https://scioperiitalia.it/sciopero/2027-02-01-plurisettoriale-personale-aziende-attivita-ferroviarie-8653",
+    "note": "Nazionale, 4 ore con modalità definite nei territori."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero nazionale del trasporto aereo",
+    "data": "2027-02-03",
+    "ora_inizio": "10:00",
+    "ora_fine": "14:00",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Roma centro",
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "USB Lavoro Privato"
+    ],
+    "fonte": "https://scioperiitalia.it/sciopero/2027-02-01-plurisettoriale-personale-aziende-attivita-ferroviarie-8653",
+    "note": "Nazionale, 4 ore."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero SBB Cargo Italia in Lombardia",
+    "data": "2027-02-12",
+    "ora_inizio": "06:00",
+    "ora_fine": null,
+    "comune": "Milano",
+    "provincia": "MI",
+    "regione": "Lombardia",
+    "luogo": null,
+    "lat": 45.4642,
+    "lng": 9.19,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FILT-CGIL"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-02",
+    "note": "Merci su rotaia, dalle 6:00 del 12/2 alle 5:59 del 13/2. Posizione: capoluogo."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero EAV a Napoli",
+    "data": "2027-02-12",
+    "ora_inizio": "19:30",
+    "ora_fine": "23:30",
+    "comune": "Napoli",
+    "provincia": "NA",
+    "regione": "Campania",
+    "luogo": null,
+    "lat": 40.8518,
+    "lng": 14.2681,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FILT-CGIL",
+      "UILT-UIL",
+      "UGL-FNA"
+    ],
+    "fonte": "https://gasbu.app/it/scioperi/2027-02",
+    "note": "Trasporto pubblico locale, 4 ore. Posizione indicativa."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero RFI a Roma",
+    "data": "2027-02-12",
+    "ora_inizio": "09:01",
+    "ora_fine": "16:59",
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": null,
+    "lat": 41.8931,
+    "lng": 12.4828,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "UILT-UIL",
+      "ORSA Ferrovie"
+    ],
+    "fonte": "https://scioperiitalia.it/notizie/2026-12-14-sciopero-treni-8688",
+    "note": "8 ore, sala circolazione e orario Area Roma. Posizione indicativa."
   }
 ]
