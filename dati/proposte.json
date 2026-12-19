@@ -224,6 +224,44 @@
     "sottotipo": "Installazione simbolica"
   },
   {
+    "tipo": "corteo",
+    "titolo": "Corteo contro la guerra a Treviso",
+    "data": "2026-12-19",
+    "ora_inizio": "16:00",
+    "ora_fine": null,
+    "comune": "Treviso",
+    "provincia": "TV",
+    "regione": "Veneto",
+    "luogo": "Via Roma, Ponte San Martino",
+    "lat": 45.6617,
+    "lng": 12.2452,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Comitato contro la guerra di Treviso"
+    ],
+    "fonte": "https://ameve.eu/treviso-corteo-contro-la-guerra-nel-centro-il-19-dicembre/",
+    "note": "Percorso: corso del Popolo, piazza Borsa, piazza dei Signori, arrivo in piazza Santa Maria dei Battuti. La fonte indica sia via Roma sia Ponte San Martino come partenza."
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Corteo per la Palestina a Schio",
+    "data": "2026-12-19",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Schio",
+    "provincia": "VI",
+    "regione": "Veneto",
+    "luogo": "Stazione ferroviaria",
+    "lat": 45.7125,
+    "lng": 11.361,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Alto Vicentino per la Palestina"
+    ],
+    "fonte": "https://www.ecovicentino.it/schio/il-corteo-pro-pal-danneggia-gli-eventi-sia-un-presidio-fisso-no-dalla-questura/",
+    "note": "Nel pomeriggio, orario non indicato. Da via Pasini e via Pasubio a piazza Falcone Borsellino; la Questura ha confermato il percorso."
+  },
+  {
     "tipo": "presidio",
     "titolo": "Manifestazione civica \"Democrazia è partecipazione\"",
     "data": "2026-12-20",
@@ -299,6 +337,27 @@
     "organizzatori": [],
     "fonte": "https://canaledieci.it/2026/12/17/tor-pignattara-meticcia-queer-e-solidale-corteo-e-manifestazione-a-roma-come-cambia-la-viabilita/",
     "note": "Arrivo a largo Pettazzoni. Percorso confermato da Roma Servizi per la Mobilità. Promotori non indicati dalle fonti."
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Marcia della Luce per la pace a Piale",
+    "data": "2026-12-20",
+    "ora_inizio": "17:00",
+    "ora_fine": null,
+    "comune": "Villa San Giovanni",
+    "provincia": "RC",
+    "regione": "Calabria",
+    "luogo": "Piazza Giovanni Paolo II, Piale",
+    "lat": 38.227,
+    "lng": 15.647,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Ponti Pialesi",
+      "MASCI Villa San Giovanni",
+      "Parrocchia Santa Croce di Piale"
+    ],
+    "fonte": "https://www.strettoweb.com/2026/12/villa-san-giovanni-a-piale-la-marcia-della-luce-sei-comunita-religiose-unite-per-la-pace/2197925/",
+    "note": "Marcia fino al Museo delle Memorie e preghiera interreligiosa; adesione di Amnesty International. Carattere anche religioso: valuti il moderatore."
   },
   {
     "tipo": "sciopero_categoria",
@@ -415,6 +474,27 @@
     ],
     "fonte": "https://www.stabiachannel.it/PoliticaLavoro/castellammare-protesta-dei-lavoratori-di-velia-ambiente-sit-in-il-21-dicembre-davanti-al-comune/117901",
     "note": "Vertenza dell'igiene urbana."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sciopero e presidio alla The Italian Sea Group",
+    "data": "2026-12-21",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Carrara",
+    "provincia": "MS",
+    "regione": "Toscana",
+    "luogo": "Ingressi del cantiere navale, Marina di Carrara",
+    "lat": 44.0365,
+    "lng": 10.042,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FIM CISL",
+      "FIOM CGIL",
+      "UILM"
+    ],
+    "fonte": "https://www.voceapuana.com/2026/12/18/vertenza-tisg-i-sindacati-proclamano-un-altro-sciopero-per-lunedi-21-dicembre-qui-una-bomba-sociale/116082",
+    "note": "Sciopero per l'intera giornata su stipendio di novembre e tredicesima. Orario del presidio non indicato. Verificare se i pagamenti arrivano prima."
   },
   {
     "tipo": "sciopero_categoria",
@@ -587,6 +667,26 @@
     "note": "Terza edizione, arrivo in piazza Roma alle 17. Patrocinio di Comune, Provincia e Unimore."
   },
   {
+    "tipo": "corteo",
+    "titolo": "Marcia della pace a Faenza",
+    "data": "2027-01-01",
+    "ora_inizio": "15:30",
+    "ora_fine": null,
+    "comune": "Faenza",
+    "provincia": "RA",
+    "regione": "Emilia-Romagna",
+    "luogo": "Chiesa di San Francesco",
+    "lat": 44.286,
+    "lng": 11.8795,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Diocesi di Faenza-Modigliana",
+      "Overall Faenza Multiculturale"
+    ],
+    "fonte": "https://ilpiccolo.org/ilpiccolo/2026/12/disarmare-la-tecnica-servire-la-pace-faenza-il-1-gennaio-in-cammino-per-la-pace/",
+    "note": "Ritrovo 15:30, intervento alle 16, poi marcia fino a piazza del Popolo (arrivo verso le 17:45)."
+  },
+  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero del commercio in Calabria",
     "data": "2027-01-06",
@@ -670,6 +770,25 @@
     ],
     "fonte": "https://blueconomy.com/it/trasporto-marittimo-e-logistica/porti/terminal-rinfuse-genova-dichiarato-sciopero/",
     "note": "Sciopero di 24 ore; orario del presidio non indicato."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del personale AMT di Genova",
+    "data": "2027-01-08",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Genova",
+    "provincia": "GE",
+    "regione": "Liguria",
+    "luogo": "Genova centro",
+    "lat": 44.4072,
+    "lng": 8.9339,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "UGL Autoferrotranvieri"
+    ],
+    "fonte": "https://www.lavocedigenova.it/2026/12/18/leggi-notizia/argomenti/trasporti-e-viabilita/articolo/amt-sciopero-ugl-di-24-ore-l8-gennaio-aggressioni-quasi-quotidiane-servono-interventi-immediati.html",
+    "note": "Trasporto pubblico, 24 ore, sul tema delle aggressioni. Annunciata anche una manifestazione davanti alla Prefettura, orario non indicato."
   },
   {
     "tipo": "sciopero_categoria",
@@ -939,6 +1058,44 @@
     ],
     "fonte": "https://scioperiitalia.it/prossimi-scioperi",
     "note": "24 ore, controllo del traffico aereo"
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero della vigilanza Securpol all'aeroporto di Palermo",
+    "data": "2027-01-15",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Cinisi",
+    "provincia": "PA",
+    "regione": "Sicilia",
+    "luogo": "Aeroporto Falcone-Borsellino",
+    "lat": 38.182,
+    "lng": 13.0995,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "UILTuCS"
+    ],
+    "fonte": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+    "note": "Intera giornata, personale di vigilanza e sicurezza Securpol."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del personale ARST in Sardegna",
+    "data": "2027-01-16",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Cagliari",
+    "provincia": "CA",
+    "regione": "Sardegna",
+    "luogo": null,
+    "lat": 39.2238,
+    "lng": 9.1217,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "ORSA Autoferro TPL"
+    ],
+    "fonte": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+    "note": "Sciopero regionale di 4 ore, con modalità diverse per servizio. Posizione: capoluogo."
   },
   {
     "tipo": "sciopero_categoria",
