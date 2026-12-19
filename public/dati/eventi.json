@@ -2,6 +2,31 @@
   "ok": true,
   "eventi": [
     {
+      "id": "2026-12-19-schio-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Corteo per la Palestina a Schio",
+      "data": "2026-12-19",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Schio",
+      "provincia": "VI",
+      "regione": "Veneto",
+      "luogo": "Stazione ferroviaria",
+      "lat": 45.7125,
+      "lng": 11.361,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Alto Vicentino per la Palestina"
+      ],
+      "fonte": "https://www.ecovicentino.it/schio/il-corteo-pro-pal-danneggia-gli-eventi-sia-un-presidio-fisso-no-dalla-questura/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:27",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-19-roma-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero nazionale dei vigili del fuoco",
@@ -29,34 +54,9 @@
       "ci_saro": null
     },
     {
-      "id": "2026-12-19-firenze-corteo-01",
-      "tipo": "corteo",
-      "titolo": "Corteo cittadino sul diritto all'abitare e il caro affitti",
-      "data": "2026-12-19",
-      "ora_inizio": null,
-      "ora_fine": null,
-      "comune": "Firenze",
-      "provincia": "FI",
-      "regione": "Toscana",
-      "luogo": "Arrivo previsto a Palazzo Vecchio",
-      "lat": 43.7693,
-      "lng": 11.2558,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "Assemblea per lo Sciopero"
-      ],
-      "fonte": "https://www.cpafisud.org/appuntamenti-definitivi-di-lotta-e-solidarieta/",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-12-13T15:18:06",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": 2
-    },
-    {
       "id": "2026-12-19-brescia-corteo-01",
       "tipo": "corteo",
-      "titolo": "Mobilitazione Nazionale",
+      "titolo": "Corteo \"Mobilitazione nazionale\"",
       "data": "2026-12-19",
       "ora_inizio": null,
       "ora_fine": null,
@@ -73,7 +73,7 @@
       "fonte": "https://www.instagram.com/share/BAki4fV4cp",
       "stato": "verificato",
       "conferme": 7,
-      "aggiornato_il": "2026-12-13T11:08:17",
+      "aggiornato_il": "2026-12-19T16:30:33",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": 7
@@ -241,7 +241,7 @@
     {
       "id": "2026-12-15-udine-corteo-01",
       "tipo": "corteo",
-      "titolo": "Mobilitazione nazionale contro il carovita",
+      "titolo": "Manifestazione contro il carovita",
       "data": "2026-12-19",
       "ora_inizio": "14:00",
       "ora_fine": null,
@@ -258,7 +258,7 @@
       "fonte": "https://www.instagram.com/p/DgqcnY_i9Iv/",
       "stato": "verificato",
       "conferme": 1,
-      "aggiornato_il": "2026-12-17T02:14:05",
+      "aggiornato_il": "2026-12-19T16:30:36",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -291,9 +291,34 @@
       "ci_saro": null
     },
     {
+      "id": "2026-12-19-firenze-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Corteo cittadino sul diritto all'abitare e il caro affitti",
+      "data": "2026-12-19",
+      "ora_inizio": "15:00",
+      "ora_fine": null,
+      "comune": "Firenze",
+      "provincia": "FI",
+      "regione": "Toscana",
+      "luogo": "Piazza San Marco",
+      "lat": 43.7693,
+      "lng": 11.2558,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Assemblea per lo Sciopero"
+      ],
+      "fonte": "https://www.cpafisud.org/appuntamenti-definitivi-di-lotta-e-solidarieta/",
+      "stato": "verificato",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T16:30:32",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": 2
+    },
+    {
       "id": "2026-12-19-milano-corteo-01",
       "tipo": "corteo",
-      "titolo": "Mobilitazione Nazionale contro il Caro Vita",
+      "titolo": "Manifestazione contro il carovita",
       "data": "2026-12-19",
       "ora_inizio": "15:00",
       "ora_fine": null,
@@ -308,7 +333,7 @@
       "fonte": "https://www.instagram.com/p/Dg8TSFpNgNP/?bqrl=OGJqYTdsNXp4aHQ2",
       "stato": "verificato",
       "conferme": 0,
-      "aggiornato_il": "2026-12-17T02:13:16",
+      "aggiornato_il": "2026-12-19T16:30:34",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": 1
@@ -339,14 +364,14 @@
     {
       "id": "2026-12-19-bologna-corteo-01",
       "tipo": "corteo",
-      "titolo": "Mobilitazione nazionale contro il carovita",
+      "titolo": "Corteo contro il carovita",
       "data": "2026-12-19",
       "ora_inizio": "15:30",
       "ora_fine": null,
       "comune": "Bologna",
       "provincia": "BO",
       "regione": "Emilia-Romagna",
-      "luogo": "piazza nettuno",
+      "luogo": "Piazza del Nettuno",
       "lat": 44.49445,
       "lng": 11.34264,
       "posizione_approssimativa": 0,
@@ -356,10 +381,35 @@
       "fonte": "https://www.instagram.com/p/Dg5QhzxoA0f/",
       "stato": "verificato",
       "conferme": 1,
-      "aggiornato_il": "2026-12-17T02:11:41",
+      "aggiornato_il": "2026-12-19T16:30:35",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": 3
+    },
+    {
+      "id": "2026-12-19-treviso-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Corteo contro la guerra a Treviso",
+      "data": "2026-12-19",
+      "ora_inizio": "16:00",
+      "ora_fine": null,
+      "comune": "Treviso",
+      "provincia": "TV",
+      "regione": "Veneto",
+      "luogo": "Via Roma, Ponte San Martino",
+      "lat": 45.6617,
+      "lng": 12.2452,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Comitato contro la guerra di Treviso"
+      ],
+      "fonte": "https://ameve.eu/treviso-corteo-contro-la-guerra-nel-centro-il-19-dicembre/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:26",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
     },
     {
       "id": "2026-12-19-carpi-corteo-01",
@@ -488,9 +538,63 @@
       "ci_saro": null
     },
     {
+      "id": "2026-12-20-villa-san-giovanni-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Marcia della Luce per la pace a Piale",
+      "data": "2026-12-20",
+      "ora_inizio": "17:00",
+      "ora_fine": null,
+      "comune": "Villa San Giovanni",
+      "provincia": "RC",
+      "regione": "Calabria",
+      "luogo": "Piazza Giovanni Paolo II, Piale",
+      "lat": 38.227,
+      "lng": 15.647,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Ponti Pialesi",
+        "MASCI Villa San Giovanni",
+        "Parrocchia Santa Croce di Piale"
+      ],
+      "fonte": "https://www.strettoweb.com/2026/12/villa-san-giovanni-a-piale-la-marcia-della-luce-sei-comunita-religiose-unite-per-la-pace/2197925/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:29",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2026-12-21-carrara-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Sciopero e presidio alla The Italian Sea Group",
+      "data": "2026-12-21",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Carrara",
+      "provincia": "MS",
+      "regione": "Toscana",
+      "luogo": "Ingressi del cantiere navale, Marina di Carrara",
+      "lat": 44.0365,
+      "lng": 10.042,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "FIM CISL",
+        "FIOM CGIL",
+        "UILM"
+      ],
+      "fonte": "https://www.voceapuana.com/2026/12/18/vertenza-tisg-i-sindacati-proclamano-un-altro-sciopero-per-lunedi-21-dicembre-qui-una-bomba-sociale/116082",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:30",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-21-bologna-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
-      "titolo": "Sciopero Poste Italiane in Emilia-Romagna",
+      "titolo": "Sciopero degli straordinari Poste Italiane in Emilia-Romagna",
       "data": "2026-12-21",
       "ora_inizio": null,
       "ora_fine": null,
@@ -505,7 +609,7 @@
       "fonte": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/",
       "stato": "verificato",
       "conferme": 0,
-      "aggiornato_il": "2026-12-09T17:39:59",
+      "aggiornato_il": "2026-12-19T16:30:37",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -898,6 +1002,32 @@
       "ci_saro": null
     },
     {
+      "id": "2027-01-01-faenza-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Marcia della pace a Faenza",
+      "data": "2027-01-01",
+      "ora_inizio": "15:30",
+      "ora_fine": null,
+      "comune": "Faenza",
+      "provincia": "RA",
+      "regione": "Emilia-Romagna",
+      "luogo": "Chiesa di San Francesco",
+      "lat": 44.286,
+      "lng": 11.8795,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Diocesi di Faenza-Modigliana",
+        "Overall Faenza Multiculturale"
+      ],
+      "fonte": "https://ilpiccolo.org/ilpiccolo/2026/12/disarmare-la-tecnica-servire-la-pace-faenza-il-1-gennaio-in-cammino-per-la-pace/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:32",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2027-01-06-catanzaro-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero del commercio in Calabria",
@@ -920,6 +1050,31 @@
       "conferme": 0,
       "aggiornato_il": "2026-12-09T17:40:11",
       "gruppo": "ag-commercio-calabria-festivi",
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2027-01-08-genova-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero del personale AMT di Genova",
+      "data": "2027-01-08",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Genova",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "luogo": "Genova centro",
+      "lat": 44.4072,
+      "lng": 8.9339,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "UGL Autoferrotranvieri"
+      ],
+      "fonte": "https://www.lavocedigenova.it/2026/12/18/leggi-notizia/argomenti/trasporti-e-viabilita/articolo/amt-sciopero-ugl-di-24-ore-l8-gennaio-aggressioni-quasi-quotidiane-servono-interventi-immediati.html",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:34",
+      "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
     },
@@ -1033,7 +1188,7 @@
     {
       "id": "2026-11-27-genova-altro-02",
       "tipo": "altro",
-      "titolo": "L'Europa brucia?",
+      "titolo": "Incontro del ciclo \"L'Europa brucia?\"",
       "data": "2027-01-09",
       "ora_inizio": "12:30",
       "ora_fine": "16:00",
@@ -1046,9 +1201,9 @@
       "posizione_approssimativa": 0,
       "organizzatori": [],
       "fonte": "https://gancio.invegendo.org/event/leuropa-brucia-2-germania-e-svizzera",
-      "stato": "verificato",
+      "stato": "da_verificare",
       "conferme": 0,
-      "aggiornato_il": "2026-11-27T12:41:51",
+      "aggiornato_il": "2026-12-19T16:30:38",
       "gruppo": "g-6427d8844cb7",
       "sottotipo": "Ciclo d'incontri",
       "ci_saro": 1
@@ -1133,8 +1288,8 @@
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero Ferrovie del Sud Est a Bari",
       "data": "2027-01-11",
-      "ora_inizio": "05:00",
-      "ora_fine": "07:59",
+      "ora_inizio": "00:00",
+      "ora_fine": "23:59",
       "comune": "Bari",
       "provincia": "BA",
       "regione": "Puglia",
@@ -1145,12 +1300,13 @@
       "organizzatori": [
         "Filt Cgil",
         "Fit Cisl",
+        "Uiltrasporti",
         "Faisa Cisal"
       ],
       "fonte": "https://gasbu.app/it/scioperi/2027-01",
       "stato": "verificato",
       "conferme": 0,
-      "aggiornato_il": "2026-12-09T17:40:16",
+      "aggiornato_il": "2026-12-19T16:30:28",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -1247,6 +1403,31 @@
       "stato": "verificato",
       "conferme": 0,
       "aggiornato_il": "2026-12-19T10:37:38",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2027-01-15-cinisi-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero della vigilanza Securpol all'aeroporto di Palermo",
+      "data": "2027-01-15",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Cinisi",
+      "provincia": "PA",
+      "regione": "Sicilia",
+      "luogo": "Aeroporto Falcone-Borsellino",
+      "lat": 38.182,
+      "lng": 13.0995,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "UILTuCS"
+      ],
+      "fonte": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:36",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -1381,6 +1562,31 @@
       "ci_saro": 1
     },
     {
+      "id": "2027-01-16-cagliari-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero del personale ARST in Sardegna",
+      "data": "2027-01-16",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Cagliari",
+      "provincia": "CA",
+      "regione": "Sardegna",
+      "luogo": "",
+      "lat": 39.2238,
+      "lng": 9.1217,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "ORSA Autoferro TPL"
+      ],
+      "fonte": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T17:00:37",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2027-01-19-roma-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero nazionale ferroviario e del trasporto pubblico locale",
@@ -1512,7 +1718,7 @@
     {
       "id": "2027-01-29-genova-altro-01",
       "tipo": "altro",
-      "titolo": "Critical Mass (CM) genovese",
+      "titolo": "Pedalata collettiva \"Critical Mass\"",
       "data": "2027-01-29",
       "ora_inizio": null,
       "ora_fine": null,
@@ -1523,13 +1729,11 @@
       "lat": 44.40307,
       "lng": 8.94499,
       "posizione_approssimativa": 0,
-      "organizzatori": [
-        "autonomo"
-      ],
+      "organizzatori": [],
       "fonte": "https://gancio.invegendo.org/event/critical-mass-cm-16",
       "stato": "verificato",
       "conferme": 0,
-      "aggiornato_il": "2026-10-21T02:46:00",
+      "aggiornato_il": "2026-12-19T16:30:39",
       "gruppo": "g-29b479924aaa",
       "sottotipo": null,
       "ci_saro": null
@@ -1637,31 +1841,6 @@
       "ci_saro": null
     },
     {
-      "id": "2027-02-12-milano-sciopero_categoria-01",
-      "tipo": "sciopero_categoria",
-      "titolo": "Sciopero SBB Cargo Italia in Lombardia",
-      "data": "2027-02-12",
-      "ora_inizio": "06:00",
-      "ora_fine": null,
-      "comune": "Milano",
-      "provincia": "MI",
-      "regione": "Lombardia",
-      "luogo": "",
-      "lat": 45.4642,
-      "lng": 9.19,
-      "posizione_approssimativa": 1,
-      "organizzatori": [
-        "FILT-CGIL"
-      ],
-      "fonte": "https://gasbu.app/it/scioperi/2027-02",
-      "stato": "verificato",
-      "conferme": 0,
-      "aggiornato_il": "2026-12-17T02:12:54",
-      "gruppo": null,
-      "sottotipo": null,
-      "ci_saro": null
-    },
-    {
       "id": "2027-02-12-roma-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero RFI a Roma",
@@ -1683,6 +1862,31 @@
       "stato": "verificato",
       "conferme": 0,
       "aggiornato_il": "2026-12-17T02:12:55",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2027-02-12-milano-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero SBB Cargo Italia in Lombardia",
+      "data": "2027-02-12",
+      "ora_inizio": "18:00",
+      "ora_fine": null,
+      "comune": "Milano",
+      "provincia": "MI",
+      "regione": "Lombardia",
+      "luogo": "",
+      "lat": 45.4642,
+      "lng": 9.19,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "FILT-CGIL"
+      ],
+      "fonte": "https://gasbu.app/it/scioperi/2027-02",
+      "stato": "verificato",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T16:30:40",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -1715,8 +1919,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-19T10:37:42",
+  "ultimo_aggiornamento": "2026-12-19T17:00:37",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-19T14:32:33Z"
+  "copia_del": "2026-12-19T18:44:00Z"
 }
