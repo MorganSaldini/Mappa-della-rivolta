@@ -412,6 +412,29 @@
       "ci_saro": null
     },
     {
+      "id": "2026-12-20-roma-corteo-01",
+      "tipo": "corteo",
+      "titolo": "Corteo a Tor Pignattara su convivenza, diritti e casa",
+      "data": "2026-12-20",
+      "ora_inizio": "15:30",
+      "ora_fine": null,
+      "comune": "Roma",
+      "provincia": "RM",
+      "regione": "Lazio",
+      "luogo": "Largo Bartolomeo Perestrello",
+      "lat": 41.8785,
+      "lng": 12.5385,
+      "posizione_approssimativa": 1,
+      "organizzatori": [],
+      "fonte": "https://canaledieci.it/2026/12/17/tor-pignattara-meticcia-queer-e-solidale-corteo-e-manifestazione-a-roma-come-cambia-la-viabilita/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T04:00:27",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2026-12-20-empoli-presidio-01",
       "tipo": "presidio",
       "titolo": "Manifestazione civica \"Democrazia è partecipazione\"",
@@ -435,6 +458,31 @@
       "stato": "verificato",
       "conferme": 0,
       "aggiornato_il": "2026-12-17T02:12:37",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2026-12-20-fano-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Fiaccolata contro la guerra a Fano",
+      "data": "2026-12-20",
+      "ora_inizio": "16:30",
+      "ora_fine": null,
+      "comune": "Fano",
+      "provincia": "PU",
+      "regione": "Marche",
+      "luogo": "Arco di Augusto",
+      "lat": 43.8433,
+      "lng": 13.015,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "Rete Pace e Disarmo Fano-Pesaro"
+      ],
+      "fonte": "https://www.ilmetauro.it/la-rete-pace-e-disarmo-fano-pesaro-scende-di-nuovo-in-piazza/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T04:00:26",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -558,6 +606,33 @@
       "stato": "verificato",
       "conferme": 0,
       "aggiornato_il": "2026-12-17T02:12:39",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
+      "id": "2026-12-21-castellammare-di-stabia-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Sit-in dei lavoratori di Velia Ambiente",
+      "data": "2026-12-21",
+      "ora_inizio": "11:00",
+      "ora_fine": "13:00",
+      "comune": "Castellammare di Stabia",
+      "provincia": "NA",
+      "regione": "Campania",
+      "luogo": "Davanti al Comune",
+      "lat": 40.6945,
+      "lng": 14.48,
+      "posizione_approssimativa": 1,
+      "organizzatori": [
+        "FP CGIL",
+        "Uiltrasporti",
+        "Fiadel"
+      ],
+      "fonte": "https://www.stabiachannel.it/PoliticaLavoro/castellammare-protesta-dei-lavoratori-di-velia-ambiente-sit-in-il-21-dicembre-davanti-al-comune/117901",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T04:00:28",
       "gruppo": null,
       "sottotipo": null,
       "ci_saro": null
@@ -849,6 +924,33 @@
       "ci_saro": null
     },
     {
+      "id": "2027-01-08-genova-presidio-01",
+      "tipo": "presidio",
+      "titolo": "Sciopero e presidio del Terminal Rinfuse di Genova",
+      "data": "2027-01-08",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Genova",
+      "provincia": "GE",
+      "regione": "Liguria",
+      "luogo": "Piazzale davanti a Palazzo San Giorgio",
+      "lat": 44.4096,
+      "lng": 8.9287,
+      "posizione_approssimativa": 0,
+      "organizzatori": [
+        "Filt CGIL",
+        "Fit CISL",
+        "Uiltrasporti"
+      ],
+      "fonte": "https://blueconomy.com/it/trasporto-marittimo-e-logistica/porti/terminal-rinfuse-genova-dichiarato-sciopero/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T04:00:30",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2027-01-08-treviso-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero degli straordinari Mobilità di Marca",
@@ -1127,6 +1229,29 @@
       "ci_saro": null
     },
     {
+      "id": "2027-01-13-napoli-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero degli operatori dei rifiuti ECOCE a Napoli",
+      "data": "2027-01-13",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Napoli",
+      "provincia": "NA",
+      "regione": "Campania",
+      "luogo": "Napoli centro",
+      "lat": 40.8518,
+      "lng": 14.2681,
+      "posizione_approssimativa": 1,
+      "organizzatori": [],
+      "fonte": "https://avvisoscioperi.it/napoli/",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T04:00:31",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2027-01-15-napoli-sciopero_categoria-01",
       "tipo": "sciopero_categoria",
       "titolo": "Sciopero ENAV a Capodichino e metro ANM a Napoli",
@@ -1362,6 +1487,29 @@
       "ci_saro": null
     },
     {
+      "id": "2027-01-25-fiumicino-sciopero_categoria-01",
+      "tipo": "sciopero_categoria",
+      "titolo": "Sciopero del trasporto scolastico Minerva Bus a Fiumicino",
+      "data": "2027-01-25",
+      "ora_inizio": null,
+      "ora_fine": null,
+      "comune": "Fiumicino",
+      "provincia": "RM",
+      "regione": "Lazio",
+      "luogo": "Fiumicino centro",
+      "lat": 41.7714,
+      "lng": 12.2286,
+      "posizione_approssimativa": 1,
+      "organizzatori": [],
+      "fonte": "https://www.qualitytravel.it/scioperi-dei-trasporti-a-gennaio-2027-il-calendario-di-treni-aerei-e-mezzi-pubblici/196296",
+      "stato": "da_verificare",
+      "conferme": 0,
+      "aggiornato_il": "2026-12-19T04:00:32",
+      "gruppo": null,
+      "sottotipo": null,
+      "ci_saro": null
+    },
+    {
       "id": "2027-01-29-genova-altro-01",
       "tipo": "altro",
       "titolo": "Critical Mass (CM) genovese",
@@ -1567,8 +1715,8 @@
       "ci_saro": null
     }
   ],
-  "ultimo_aggiornamento": "2026-12-17T14:00:37",
+  "ultimo_aggiornamento": "2026-12-19T04:00:32",
   "giorni_conservazione": 30,
   "giorni_archivio": 365,
-  "copia_del": "2026-12-18T23:32:45Z"
+  "copia_del": "2026-12-19T08:28:38Z"
 }
