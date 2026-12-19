@@ -53,6 +53,14 @@ S['impatto'] = impatto
 def tap(d=.08):
     t = T(d); y = np.sin(2 * np.pi * 1300 * t) * np.exp(-t * 120) + .5 * hp(rng.standard_normal(len(t)), 3000) * np.exp(-t * 200); return norm(y, .22)
 S['tap'] = tap
+def tastiera(d=3.6):
+    t = T(d); y = np.zeros(len(t)); s = 0.05
+    while s < d - .05:
+        i = int(s * SR); n = int(.03 * SR); k = np.arange(n) / SR
+        y[i:i + n] += (np.sin(2 * np.pi * (1800 + rng.random() * 900) * k) * .4 + hp(rng.standard_normal(n), 2500)) * np.exp(-k * 160)
+        s += .07 + rng.random() * .09
+    return norm(y, .16)
+S['tastiera'] = tastiera
 S['aereo'] = lambda d=.5: norm(sweep_noise(d, 800, 9000, lambda u: np.sin(np.pi * u) ** 1.5), .2)
 out, dur, ev = sys.argv[1], float(sys.argv[2]), json.load(open(sys.argv[3]))
 mix = np.zeros(int(SR * dur) + SR)
