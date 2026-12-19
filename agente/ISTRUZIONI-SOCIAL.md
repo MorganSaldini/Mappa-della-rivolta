@@ -40,13 +40,21 @@ I social della mappa **fanno informazione**. Raccontare, annunciare e ringraziar
 ## Stile
 - Video con il telefono (catture del sito, `registra2.mjs` + `componi4.py`): sfondo di un colore diverso dal sito (rosso #c8322a o scuro), così il telefono si stacca dallo sfondo. Durata circa 20 s, zoom sui tocchi, cronometro solo se il tempo mostrato è vero. Quando il sito avrà la mappa satellitare, usa quella nelle catture al posto dello sfondo disegnato (`tile2.mjs`).
 Carta #f6f3ee, inchiostro #1c1b1f, rosso #c8322a, colori dei tipi come in `public/app.js`, titoli Barlow Condensed, testo Source Sans 3. Storie e reel 1080x1920 (testi importanti fuori dai primi 250 px e dagli ultimi 300 px); caroselli e post 1080x1350.
-Reel: **copertina come primo fotogramma (0,6 s)**, perché Meta Business Suite usa il primo fotogramma come miniatura; suono bling di sottofondo con `suoni.py` (picco circa −21 dB, molto di sottofondo); niente musica coperta da diritti.
+Reel: **copertina come primo fotogramma (0,6 s)**, perché Meta Business Suite usa il primo fotogramma come miniatura; per i reel con voce suoni su ogni entrata con la skill **reel-mappa** (`sfx`), niente fruscii di stacco tra le scene; il bling di `suoni.py` solo per i reel senza voce; niente musica coperta da diritti.
 Tono informativo e rispettoso; distacco politico (nessun partito, governo o persona attaccata). Niente dati personali, volti riconoscibili, inviti a violenza, blocchi, occupazioni o danneggiamenti.
 Controllo visivo obbligatorio di ogni immagine e di fotogrammi di ogni video prima di mandarli.
 
+## Skill da usare in automatico (sempre, senza che l'utente lo chieda)
+Sono in `.claude/skills/`; aprile e seguile nel punto indicato. Le regole di questo file prevalgono in caso di dubbio.
+1. **piano-contenuti** — ogni lunedì (o quando il calendario della settimana è vuoto o poco chiaro): ricerca delle notizie della settimana e tabella delle idee; aggiorna `CALENDARIO.md`. Prima di mandare ogni bozza: **punteggio** della bozza (modalità 3) con i dati dei post passati, se ci sono; sotto 80 correggi prima di mandarla.
+2. **hook-mappa** — per ogni copertina di carosello e per ogni apertura di reel: scrivi i 6 ganci, scegli il più forte e metti gli altri 2 migliori nel messaggio all'utente come alternative.
+3. **storia-instagram-mappa** — caroselli, storie e post statici.
+4. **reel-mappa** — ogni reel con voce: schema a picchi (A, B o C), testo per ElevenLabs, scene allineate alla voce, suoni su ogni entrata, finale Salva/Condividi/Segui. Senza voce pronta, prepara il testo da registrare e un'anteprima senza voce.
+5. **copione-reel** — quando l'utente manda il video di un reel di riferimento ("fai come questo"): analisi del riferimento, copione con controllo qualità 95/100, poi montaggio con reel-mappa.
+
 ## Giro BOZZE (sera prima, circa 21:00)
-1. Leggi in `CALENDARIO.md` i due contenuti di domani.
-2. Leggi i dati, crea grafiche/video e didascalia, salva `bozze/…md` con stato "bozza", commit e push su main.
+1. Leggi in `CALENDARIO.md` i due contenuti di domani (se mancano o domani è lunedì, usa prima **piano-contenuti**).
+2. Leggi i dati, scrivi i ganci con **hook-mappa**, crea grafiche (storia-instagram-mappa) o reel (**reel-mappa**) e didascalia, dai il punteggio con **piano-contenuti**, salva `bozze/…md` con stato "bozza", commit e push su main.
 3. Manda all'utente i file (SendUserFile) e un messaggio breve: cosa contiene, cosa hai escluso e perché, domande aperte. Notifica sul telefono.
 4. Se l'utente risponde con correzioni, applicale, aggiorna la bozza e fai commit.
 

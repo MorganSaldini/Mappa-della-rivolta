@@ -36,5 +36,8 @@ Flusso normale: **programmatore o web-designer → verificatore → (se OK) depl
 7. Nessun deploy, push o modifica al database di produzione senza conferma esplicita dell'amministratore.
 8. Codice, testi e grafica originali: il sito francese è solo un modello funzionale.
 
+## Flusso social (automatico)
+Per ogni contenuto Instagram usa da solo, senza aspettare che l'utente lo chieda: **piano-contenuti** (tema e notizie della settimana, punteggio delle bozze) → **hook-mappa** (ganci) → **storia-instagram-mappa** (caroselli e storie) o **reel-mappa** (reel con voce) → **copione-reel** se c'è un reel di riferimento. Dettagli in `agente/ISTRUZIONI-SOCIAL.md`. Le stesse skill sono nel repository `sala-social`.
+
 ## Skill disponibili (`.claude/skills/`)
 mappa-mobilitazioni · segnalazioni-mobilitazioni · amministratore-mappa · verifica-fonti-mobilitazioni · sicurezza-mappa · consulente-legale-mappa · portavoce-mappa · web-designer-mappa · storia-instagram-mappa · moderazione-chat-eventi · deploy-mappa · reel-mappa · hook-mappa · copione-reel · piano-contenuti · frontend-design · skill-creator (per crearne di nuove)

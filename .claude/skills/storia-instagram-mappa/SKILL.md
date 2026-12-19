@@ -13,6 +13,11 @@ Obiettivo: schermate PNG 1080x1920 (o reel e caroselli quando richiesti) pronte 
 - Account Instagram del progetto, se esiste (per menzionarlo).
 Se l'utente non risponde, usa i default e dillo in una riga.
 
+## Skill collegate (usale in automatico)
+- **hook-mappa** per il titolo di copertina: 6 ganci, scegli il più forte, proponi 2 alternative.
+- **piano-contenuti** per scegliere il tema quando manca, e per dare il punteggio alla bozza prima di consegnarla.
+- **reel-mappa** se il contenuto richiesto è un reel con voce; **copione-reel** se l'utente manda un reel di riferimento.
+
 ## Passi
 1. **Dati veri.** La shell non raggiunge il sito: apri https://mappadellarivolta.org nel browser e con JavaScript leggi `await fetch('/api/mobilitazioni').then(r=>r.json())`. Se il browser non c'è, usa la copia `public/dati/eventi.json` del repository (dopo `git pull`) e dillo. Salva gli eventi come array JSON di oggetti con almeno tipo, data, comune, lat, lng, stato, titolo in `eventi.json` nella cartella di lavoro.
 2. **Numeri delle piazze** (solo se il contenuto parla di partecipanti): segui la sezione "Numeri delle piazze" qui sotto.

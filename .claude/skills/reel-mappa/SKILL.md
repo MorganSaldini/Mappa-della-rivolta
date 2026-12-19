@@ -7,6 +7,11 @@ description: Crea reel Instagram (1080x1920) per @mappadellarivolta con voce nar
 
 Rispondi in italiano semplice, con passaggi numerati. Questa skill si aggiunge a `storia-instagram-mappa`: le sue regole (dati veri, paletti legali, voce non da IA, riga finale sulle fonti) valgono anche qui e prevalgono in caso di dubbio.
 
+## 0. Skill collegate (usale in automatico)
+- **hook-mappa** per la frase d'apertura (scegli tra i 6 ganci).
+- **copione-reel** se l'utente ha mandato un reel di riferimento.
+- **piano-contenuti** (punteggio) prima di consegnare il copione o il video.
+
 ## 1. Scegli lo schema (prima di scrivere)
 Il ritmo segue una curva a **picchi ripetuti**: l'attenzione non deve mai calare a zero. Ogni 4–8 secondi c'è un nuovo picco: un numero che sale, una parola che sbatte, un timbro, una domanda.
 
