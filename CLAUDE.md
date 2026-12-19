@@ -37,4 +37,4 @@ Flusso normale: **programmatore o web-designer → verificatore → (se OK) depl
 8. Codice, testi e grafica originali: il sito francese è solo un modello funzionale.
 
 ## Skill disponibili (`.claude/skills/`)
-mappa-mobilitazioni · segnalazioni-mobilitazioni · amministratore-mappa · verifica-fonti-mobilitazioni · sicurezza-mappa · consulente-legale-mappa · portavoce-mappa · web-designer-mappa · storia-instagram-mappa · moderazione-chat-eventi · deploy-mappa · frontend-design · skill-creator (per crearne di nuove)
+mappa-mobilitazioni · segnalazioni-mobilitazioni · amministratore-mappa · verifica-fonti-mobilitazioni · sicurezza-mappa · consulente-legale-mappa · portavoce-mappa · web-designer-mappa · storia-instagram-mappa · moderazione-chat-eventi · deploy-mappa · reel-mappa · frontend-design · skill-creator (per crearne di nuove)
