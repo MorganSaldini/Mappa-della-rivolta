@@ -1,125 +1,5 @@
 [
   {
-    "tipo": "corteo",
-    "titolo": "Fiaccolata per la pace in centro a Empoli",
-    "data": "2026-12-17",
-    "ora_inizio": "17:45",
-    "ora_fine": null,
-    "comune": "Empoli",
-    "provincia": "FI",
-    "regione": "Toscana",
-    "luogo": "Piazza della Vittoria",
-    "lat": 43.7192,
-    "lng": 10.9477,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Empoli per la Pace"
-    ],
-    "fonte": "https://www.clebs.it/empoli-per-la-pace-il-17-dicembre-una-fiaccolata-in-centro-anon-vogliamo-rassegnarci-alla-.htm",
-    "note": "Ritrovo alla Tenda della Pace; alle 19 presidio con interventi, musica e letture."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio sulla vertenza casa davanti alla sede ACER",
-    "data": "2026-12-17",
-    "ora_inizio": "10:00",
-    "ora_fine": null,
-    "comune": "Ferrara",
-    "provincia": "FE",
-    "regione": "Emilia-Romagna",
-    "luogo": "Sede ACER, corso Vittorio Veneto 7",
-    "lat": 44.833,
-    "lng": 11.613,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "SUNIA",
-      "CGIL Ferrara"
-    ],
-    "fonte": "https://www.cgilfe.it/vertenza-casa-a-ferrara-presidio-davanti-sede-acer-il-17-dicembre/",
-    "note": "Alloggi pubblici e graduatorie ERP; presenti anche associazioni studentesche."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidi al Tribunale e all'Ufficio scolastico regionale",
-    "data": "2026-12-17",
-    "ora_inizio": "09:30",
-    "ora_fine": null,
-    "comune": "Firenze",
-    "provincia": "FI",
-    "regione": "Toscana",
-    "luogo": "Palazzo di Giustizia, viale Guidoni",
-    "lat": 43.7945,
-    "lng": 11.223,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "CUB",
-      "Confederazione Cobas",
-      "FLC CGIL",
-      "Gilda Unams"
-    ],
-    "fonte": "https://www.gonews.it/2026/12/15/strage-via-mariti-presidio-tribunale-firenze/",
-    "note": "9:30 Tribunale, udienza sul crollo di via Mariti (CUB, Cobas). 10:30 via Mannelli 113, CPIA 2 (FLC, Gilda; fonte ilmiogiornale.org)."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio FLC CGIL per salari e precariato",
-    "data": "2026-12-17",
-    "ora_inizio": "12:00",
-    "ora_fine": "16:00",
-    "comune": "Roma",
-    "provincia": "RM",
-    "regione": "Lazio",
-    "luogo": "Piazza Capranica",
-    "lat": 41.9002,
-    "lng": 12.4776,
-    "posizione_approssimativa": false,
-    "organizzatori": [
-      "FLC CGIL"
-    ],
-    "fonte": "https://orizzonteinsegnanti.it/flc-cgil-indice-presidio-a-roma-per-salari-e-precariato/",
-    "note": "Presidio nazionale del settore conoscenza. Lo stesso giorno presidio CGIL sulla manovra in piazza Montecitorio, 10-17 (cgil.it)."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio dei lavoratori delle Fonderie Pisano",
-    "data": "2026-12-17",
-    "ora_inizio": "09:30",
-    "ora_fine": null,
-    "comune": "Salerno",
-    "provincia": "SA",
-    "regione": "Campania",
-    "luogo": "Uffici della Regione Campania, via Generale Clark",
-    "lat": 40.66,
-    "lng": 14.788,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "Fiom CGIL Salerno"
-    ],
-    "fonte": "https://www.salernonotizie.it/2026/12/15/fonderie-pisano-fiom-annuncia-un-presidio-il-17-dicembre-davanti-agli-uffici-regionali-di-salerno/",
-    "note": "Garanzie occupazionali: la cassa integrazione scade il 31/12."
-  },
-  {
-    "tipo": "presidio",
-    "titolo": "Presidio dei lavoratori della cooperativa Altamarea",
-    "data": "2026-12-17",
-    "ora_inizio": "12:00",
-    "ora_fine": "15:00",
-    "comune": "Vinci",
-    "provincia": "FI",
-    "regione": "Toscana",
-    "luogo": "Piazza Guidi 1, davanti a Casa Magdala",
-    "lat": 43.7873,
-    "lng": 10.9262,
-    "posizione_approssimativa": true,
-    "organizzatori": [
-      "FP CGIL",
-      "CISL FP",
-      "UILTuCS"
-    ],
-    "fonte": "https://cgiltoscana.it/2026/12/15/servizi-salute-mentale-stato-di-agitazione-in-altamarea-empolese-bargino-e-livorno-presidio-a-vinci-fi/",
-    "note": "Servizi di salute mentale: stato di agitazione per il pagamento delle tredicesime."
-  },
-  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero di scuola e università in Molise",
     "data": "2026-12-18",
@@ -258,6 +138,83 @@
     "note": "4 ore, trasporto merci, azienda di Volla; confermato da skuola.net"
   },
   {
+    "tipo": "presidio",
+    "titolo": "Sciopero e presidio dei lavoratori The Italian Sea Group",
+    "data": "2026-12-18",
+    "ora_inizio": "07:00",
+    "ora_fine": null,
+    "comune": "Carrara",
+    "provincia": "MS",
+    "regione": "Toscana",
+    "luogo": "Cantiere navale, Marina di Carrara",
+    "lat": 44.0365,
+    "lng": 10.042,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FIM-CISL",
+      "FIOM-CGIL",
+      "UILM-UIL"
+    ],
+    "fonte": "https://www.voceapuana.com/2026/12/17/tisg-rinvii-e-nessuna-certezza-sul-pagamento-degli-arretrati-per-i-500-lavoratori-proclamati-sciopero-e-presidio/116025",
+    "note": "Sciopero di 8 ore per gli arretrati non pagati; presidio davanti al cantiere."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sciopero e presidio alla Ceramica Dolomite di Trichiana",
+    "data": "2026-12-18",
+    "ora_inizio": "11:00",
+    "ora_fine": "12:00",
+    "comune": "Borgo Valbelluna",
+    "provincia": "BL",
+    "regione": "Veneto",
+    "luogo": "Stabilimento Ceramica Dolomite, Trichiana",
+    "lat": 46.075,
+    "lng": 12.133,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Filcams CGIL Belluno",
+      "Fisascat CISL Belluno Treviso"
+    ],
+    "fonte": "https://www.radiopiu.net/wordpress/giornale-radiopiu-16-dicembre-2026-direttore-mirko-mezzacasa/",
+    "note": "Un'ora di sciopero contro il licenziamento collettivo di 16 dipendenti di Coop Service."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sciopero e presidio alla Schott Italvetro",
+    "data": "2026-12-18",
+    "ora_inizio": "08:30",
+    "ora_fine": "10:30",
+    "comune": "Borgo a Mozzano",
+    "provincia": "LU",
+    "regione": "Toscana",
+    "luogo": "Stabilimento Schott Italvetro",
+    "lat": 43.978,
+    "lng": 10.545,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://www.lagazzettadelserchio.net/presidio-dei-lavoratori-alla-schott-italvetro/",
+    "note": "Primo degli scioperi contro la fine della mezz'ora di pausa mensa retribuita. Sigle non indicate dalla fonte."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sciopero e sit-in alla Celi di Stroncone",
+    "data": "2026-12-18",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Stroncone",
+    "provincia": "TR",
+    "regione": "Umbria",
+    "luogo": "Stabilimento Celi, Vascigliano",
+    "lat": 42.499,
+    "lng": 12.663,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Fillea CGIL Umbria"
+    ],
+    "fonte": "https://www.umbria24.it/economia/crisi-tisg-sciopero-di-otto-ore-alla-celi-di-stroncone-con-sit-in-davanti-lo-stabilimento/",
+    "note": "Sciopero di 8 ore, crisi del gruppo TISG. Orario del sit-in non indicato; posizione sul centro del comune."
+  },
+  {
     "tipo": "corteo",
     "titolo": "Corteo dei medici di medicina generale della Puglia",
     "data": "2026-12-19",
@@ -283,20 +240,20 @@
     "tipo": "corteo",
     "titolo": "Corteo cittadino sul diritto all'abitare e il caro affitti",
     "data": "2026-12-19",
-    "ora_inizio": null,
+    "ora_inizio": "15:00",
     "ora_fine": null,
     "comune": "Firenze",
     "provincia": "FI",
     "regione": "Toscana",
-    "luogo": "Arrivo previsto a Palazzo Vecchio",
-    "lat": 43.7693,
-    "lng": 11.2558,
-    "posizione_approssimativa": true,
+    "luogo": "Piazza San Marco",
+    "lat": 43.778,
+    "lng": 11.259,
+    "posizione_approssimativa": false,
     "organizzatori": [
       "Assemblea per lo Sciopero"
     ],
-    "fonte": "https://www.cpafisud.org/appuntamenti-definitivi-di-lotta-e-solidarieta/",
-    "note": "Fonte di un centro sociale; partenza e orario non indicati. Verificare percorso e agibilità di piazza Signoria."
+    "fonte": "https://www.controradio.it/casa-e-carovita-corteo-a-firenze-il-19-dicembre/",
+    "note": "Percorso nel centro storico con arrivo previsto in piazza della Signoria: verificare il percorso autorizzato."
   },
   {
     "tipo": "corteo",
@@ -523,6 +480,42 @@
     "note": "Personale EDA Servizi e cooperativa Culture, intera giornata. Uno sciopero analogo del 19/12 risulta revocato (avvisoscioperi.it)."
   },
   {
+    "tipo": "presidio",
+    "titolo": "Fiaccolata contro la guerra a Fano",
+    "data": "2026-12-20",
+    "ora_inizio": "16:30",
+    "ora_fine": null,
+    "comune": "Fano",
+    "provincia": "PU",
+    "regione": "Marche",
+    "luogo": "Arco di Augusto",
+    "lat": 43.8433,
+    "lng": 13.015,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "Rete Pace e Disarmo Fano-Pesaro"
+    ],
+    "fonte": "https://www.ilmetauro.it/la-rete-pace-e-disarmo-fano-pesaro-scende-di-nuovo-in-piazza/",
+    "note": "La fonte non indica un percorso: inserita come presidio."
+  },
+  {
+    "tipo": "corteo",
+    "titolo": "Corteo a Tor Pignattara su convivenza, diritti e casa",
+    "data": "2026-12-20",
+    "ora_inizio": "15:30",
+    "ora_fine": null,
+    "comune": "Roma",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Largo Bartolomeo Perestrello",
+    "lat": 41.8785,
+    "lng": 12.5385,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://canaledieci.it/2026/12/17/tor-pignattara-meticcia-queer-e-solidale-corteo-e-manifestazione-a-roma-come-cambia-la-viabilita/",
+    "note": "Arrivo a largo Pettazzoni. Percorso confermato da Roma Servizi per la Mobilità. Promotori non indicati dalle fonti."
+  },
+  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero Poste Italiane in Emilia-Romagna",
     "data": "2026-12-21",
@@ -616,6 +609,27 @@
     ],
     "fonte": "https://www.sindacato.it/scioperi/2026-12",
     "note": "Astensione da tutte le udienze civili e penali."
+  },
+  {
+    "tipo": "presidio",
+    "titolo": "Sit-in dei lavoratori di Velia Ambiente",
+    "data": "2026-12-21",
+    "ora_inizio": "11:00",
+    "ora_fine": "13:00",
+    "comune": "Castellammare di Stabia",
+    "provincia": "NA",
+    "regione": "Campania",
+    "luogo": "Davanti al Comune",
+    "lat": 40.6945,
+    "lng": 14.48,
+    "posizione_approssimativa": true,
+    "organizzatori": [
+      "FP CGIL",
+      "Uiltrasporti",
+      "Fiadel"
+    ],
+    "fonte": "https://www.stabiachannel.it/PoliticaLavoro/castellammare-protesta-dei-lavoratori-di-velia-ambiente-sit-in-il-21-dicembre-davanti-al-comune/117901",
+    "note": "Vertenza dell'igiene urbana."
   },
   {
     "tipo": "sciopero_categoria",
@@ -852,6 +866,27 @@
     "note": "Sciopero del lavoro straordinario nel trasporto locale dall'8 gennaio al 5 febbraio."
   },
   {
+    "tipo": "presidio",
+    "titolo": "Sciopero e presidio del Terminal Rinfuse di Genova",
+    "data": "2027-01-08",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Genova",
+    "provincia": "GE",
+    "regione": "Liguria",
+    "luogo": "Piazzale davanti a Palazzo San Giorgio",
+    "lat": 44.4096,
+    "lng": 8.9287,
+    "posizione_approssimativa": false,
+    "organizzatori": [
+      "Filt CGIL",
+      "Fit CISL",
+      "Uiltrasporti"
+    ],
+    "fonte": "https://blueconomy.com/it/trasporto-marittimo-e-logistica/porti/terminal-rinfuse-genova-dichiarato-sciopero/",
+    "note": "Sciopero di 24 ore; orario del presidio non indicato."
+  },
+  {
     "tipo": "sciopero_categoria",
     "titolo": "Sciopero nazionale Altmann Rail Traction Italia (merci su rotaia)",
     "data": "2027-01-09",
@@ -1003,6 +1038,23 @@
     "organizzatori": [],
     "fonte": "https://avvisoscioperi.it/torino/",
     "note": "Sigla promotrice non indicata dalla fonte."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero degli operatori dei rifiuti ECOCE a Napoli",
+    "data": "2027-01-13",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Napoli",
+    "provincia": "NA",
+    "regione": "Campania",
+    "luogo": "Napoli centro",
+    "lat": 40.8518,
+    "lng": 14.2681,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://avvisoscioperi.it/napoli/",
+    "note": "Tutto il giorno, fino al 14/1. Sigle e comune esatto del servizio non indicati: da verificare."
   },
   {
     "tipo": "sciopero_categoria",
@@ -1165,6 +1217,23 @@
     ],
     "fonte": "https://gasbu.app/it/scioperi/2027-01",
     "note": "Sciopero regionale, circolazione e uffici RFI. Posizione: capoluogo."
+  },
+  {
+    "tipo": "sciopero_categoria",
+    "titolo": "Sciopero del trasporto scolastico Minerva Bus a Fiumicino",
+    "data": "2027-01-25",
+    "ora_inizio": null,
+    "ora_fine": null,
+    "comune": "Fiumicino",
+    "provincia": "RM",
+    "regione": "Lazio",
+    "luogo": "Fiumicino centro",
+    "lat": 41.7714,
+    "lng": 12.2286,
+    "posizione_approssimativa": true,
+    "organizzatori": [],
+    "fonte": "https://www.qualitytravel.it/scioperi-dei-trasporti-a-gennaio-2027-il-calendario-di-treni-aerei-e-mezzi-pubblici/196296",
+    "note": "Trasporto scolastico e per disabili; garantita la corsa di andata del mattino. Sigle non indicate."
   },
   {
     "tipo": "sciopero_categoria",
